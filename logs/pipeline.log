@@ -1,0 +1,13 @@
+INFO:root:Pipeline iniciado
+INFO:root:Pipeline iniciado
+2026-05-18 12:18:40,079 - INFO - Pipeline iniciado
+2026-05-18 12:18:40,079 - INFO - Extraindo dados
+2026-05-18 12:18:40,089 - INFO - Transformando dados
+2026-05-18 12:18:40,097 - INFO - Calculando KPIs
+2026-05-18 12:18:40,098 - ERROR - Erro no pipeline: 'forma_pagamento'
+2026-05-18 12:20:03,061 - INFO - Pipeline iniciado
+2026-05-18 12:20:03,061 - INFO - Extraindo dados
+2026-05-18 12:20:03,067 - INFO - Transformando dados
+2026-05-18 12:20:03,072 - INFO - Calculando KPIs
+2026-05-18 12:20:03,074 - INFO - Salvando dados processados
+2026-05-18 12:20:03,083 - INFO - Pipeline finalizado com sucesso

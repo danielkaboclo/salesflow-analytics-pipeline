@@ -1,0 +1,701 @@
+data,pedido_id,cliente,produto,categoria,valor,quantidade,regiao,vendedor,pagamento,total_vendas
+2026-06-13,1000,Patricia Gomes,Mouse Gamer,Periféricos,135.75,3,SUL,Bruno,Boleto,407.25
+2026-01-27,1001,Marina Souza,AirPods,Áudio,1284.34,4,SUDESTE,Ana,PIX,5137.36
+2026-03-01,1002,Gabriel Alves,AirPods,Áudio,1428.57,5,CENTRO-OESTE,Lucas,PIX,7142.849999999999
+2026-04-25,1003,Amanda Rocha,Notebook Acer,Eletrônicos,3535.86,1,NORTE,Camila,Cartão,3535.86
+2026-02-09,1004,Fernanda Lima,Monitor 24,Eletrônicos,1309.73,3,SUDESTE,Lucas,PIX,3929.19
+2026-04-02,1005,Pedro Henrique,Headset,Áudio,285.81,1,CENTRO-OESTE,Ana,Cartão,285.81
+2026-01-21,1006,Vanessa Melo,AirPods,Áudio,1342.09,5,CENTRO-OESTE,Bruno,Boleto,6710.45
+2026-01-18,1007,João Pedro,Notebook Dell,Eletrônicos,4645.14,3,SUL,Ana,Cartão,13935.420000000002
+2026-03-13,1008,Amanda Rocha,Processador Ryzen,Hardware,1848.85,3,NORDESTE,Camila,PIX,5546.549999999999
+2026-06-21,1009,Amanda Rocha,Cadeira Gamer,Móveis,1872.66,1,CENTRO-OESTE,Bruno,PIX,1872.66
+2026-04-29,1010,Patricia Gomes,SSD 1TB,Hardware,496.07,5,NORDESTE,Ana,PIX,2480.35
+2026-01-09,1011,Gabriel Alves,Headset,Áudio,274.47,1,CENTRO-OESTE,Camila,PIX,274.47
+2026-06-17,1012,Rafael Costa,Processador Ryzen,Hardware,1762.43,4,NORDESTE,Bruno,PIX,7049.72
+2026-05-24,1013,Beatriz Oliveira,AirPods,Áudio,1333.57,5,CENTRO-OESTE,Lucas,Cartão,6667.849999999999
+2026-02-26,1014,Marina Souza,Teclado Mecânico,Periféricos,320.61,1,SUDESTE,Bruno,Boleto,320.61
+2026-02-10,1015,Leonardo Santos,SSD 1TB,Hardware,530.03,4,CENTRO-OESTE,Lucas,Boleto,2120.12
+2026-03-06,1016,Fernanda Lima,AirPods,Áudio,1501.02,1,CENTRO-OESTE,Camila,Boleto,1501.02
+2026-03-29,1017,Pedro Henrique,Mouse Gamer,Periféricos,143.81,2,SUDESTE,Camila,Boleto,287.62
+2026-02-15,1018,Gabriel Alves,AirPods,Áudio,1515.54,3,SUL,Camila,PIX,4546.62
+2026-05-19,1019,Thiago Ribeiro,AirPods,Áudio,1517.18,5,NORTE,Ana,PIX,7585.900000000001
+2026-04-03,1020,João Pedro,Cadeira Gamer,Móveis,1706.2,2,SUDESTE,Lucas,PIX,3412.4
+2026-05-17,1021,Amanda Rocha,Teclado Mecânico,Periféricos,296.22,4,NORDESTE,Lucas,PIX,1184.88
+2026-05-19,1022,Vanessa Melo,Monitor 24,Eletrônicos,1251.11,4,NORTE,Lucas,PIX,5004.44
+2026-03-05,1023,Patricia Gomes,Monitor 24,Eletrônicos,1095.37,1,CENTRO-OESTE,Bruno,PIX,1095.37
+2026-01-19,1024,Thiago Ribeiro,Notebook Dell,Eletrônicos,4256.05,1,SUDESTE,Bruno,Cartão,4256.05
+2026-06-21,1025,Carla Mendes,Processador Ryzen,Hardware,1697.13,2,SUL,Lucas,Cartão,3394.26
+2026-02-18,1026,Vanessa Melo,Mouse Gamer,Periféricos,137.91,4,NORTE,Lucas,Cartão,551.64
+2026-01-14,1027,Fernanda Lima,Mouse Gamer,Periféricos,136.82,3,SUL,Bruno,PIX,410.46
+2026-05-18,1028,Lucas Martins,Processador Ryzen,Hardware,1670.47,2,NORTE,Bruno,PIX,3340.94
+2026-04-24,1029,Carlos Silva,AirPods,Áudio,1287.41,5,SUDESTE,Bruno,PIX,6437.05
+2026-04-15,1030,Marina Souza,Processador Ryzen,Hardware,1793.29,4,SUL,Lucas,PIX,7173.16
+2026-04-10,1031,Juliana Castro,Cadeira Gamer,Móveis,1953.55,4,NORTE,Lucas,PIX,7814.2
+2026-02-18,1032,Marina Souza,Cadeira Gamer,Móveis,1698.37,1,NORDESTE,Ana,PIX,1698.37
+2026-05-30,1033,Amanda Rocha,Processador Ryzen,Hardware,1801.03,5,SUDESTE,Ana,PIX,9005.15
+2026-01-18,1034,Leonardo Santos,Notebook Acer,Eletrônicos,3380.29,2,SUDESTE,Bruno,Boleto,6760.58
+2026-06-02,1035,Thiago Ribeiro,Notebook Dell,Eletrônicos,4607.44,4,NORDESTE,Bruno,Boleto,18429.76
+2026-03-22,1036,Juliana Castro,Monitor 24,Eletrônicos,1143.75,2,NORTE,Camila,PIX,2287.5
+2026-01-03,1037,Fernanda Lima,Processador Ryzen,Hardware,1843.62,5,SUDESTE,Bruno,Boleto,9218.099999999999
+2026-03-09,1038,Patricia Gomes,Teclado Mecânico,Periféricos,347.73,1,NORDESTE,Camila,PIX,347.73
+2026-04-23,1039,Carlos Silva,AirPods,Áudio,1456.99,5,CENTRO-OESTE,Camila,Boleto,7284.95
+2026-01-27,1040,Rafael Costa,Teclado Mecânico,Periféricos,304.93,1,NORDESTE,Camila,Boleto,304.93
+2026-02-23,1041,Carla Mendes,Headset,Áudio,263.4,3,NORDESTE,Ana,PIX,790.1999999999999
+2026-06-12,1042,Carlos Silva,SSD 1TB,Hardware,554.25,1,NORDESTE,Bruno,Boleto,554.25
+2026-03-09,1043,Beatriz Oliveira,Teclado Mecânico,Periféricos,335.44,5,CENTRO-OESTE,Ana,PIX,1677.2
+2026-01-20,1044,Rafael Costa,Teclado Mecânico,Periféricos,322.92,3,NORTE,Bruno,PIX,968.76
+2026-03-20,1045,Vanessa Melo,Headset,Áudio,302.34,1,SUL,Bruno,Boleto,302.34
+2026-01-27,1046,Rafael Costa,Headset,Áudio,295.69,4,SUL,Bruno,PIX,1182.76
+2026-04-16,1047,Beatriz Oliveira,Notebook Dell,Eletrônicos,4211.42,3,SUL,Camila,PIX,12634.26
+2026-06-29,1048,Carla Mendes,Mouse Gamer,Periféricos,146.48,1,SUL,Bruno,Cartão,146.48
+2026-03-31,1049,Patricia Gomes,Cadeira Gamer,Móveis,1915.39,2,SUDESTE,Bruno,Cartão,3830.78
+2026-03-26,1050,Vanessa Melo,Cadeira Gamer,Móveis,1931.17,3,CENTRO-OESTE,Lucas,Boleto,5793.51
+2026-05-18,1051,Lucas Martins,Headset,Áudio,304.6,1,SUL,Camila,PIX,304.6
+2026-01-28,1052,Beatriz Oliveira,Notebook Acer,Eletrônicos,3651.58,3,CENTRO-OESTE,Ana,Cartão,10954.74
+2026-05-28,1053,Carlos Silva,Monitor 24,Eletrônicos,1141.13,4,CENTRO-OESTE,Bruno,Cartão,4564.52
+2026-04-21,1054,Thiago Ribeiro,Mouse Gamer,Periféricos,163.47,3,SUDESTE,Camila,Boleto,490.40999999999997
+2026-03-21,1055,Rafael Costa,SSD 1TB,Hardware,501.92,3,SUL,Lucas,Boleto,1505.76
+2026-04-08,1056,Leonardo Santos,Teclado Mecânico,Periféricos,327.39,3,CENTRO-OESTE,Ana,Cartão,982.17
+2026-03-15,1057,Thiago Ribeiro,Monitor 24,Eletrônicos,1183.17,5,NORTE,Lucas,Cartão,5915.85
+2026-06-22,1058,João Pedro,Monitor 24,Eletrônicos,1202.68,2,NORDESTE,Camila,PIX,2405.36
+2026-03-02,1059,Rafael Costa,Cadeira Gamer,Móveis,1700.87,2,SUDESTE,Ana,PIX,3401.74
+2026-05-02,1060,Pedro Henrique,Notebook Acer,Eletrônicos,3958.81,1,NORTE,Bruno,Boleto,3958.81
+2026-06-28,1061,Rafael Costa,SSD 1TB,Hardware,519.42,2,SUDESTE,Ana,Cartão,1038.84
+2026-02-26,1062,Pedro Henrique,Teclado Mecânico,Periféricos,339.46,5,SUDESTE,Bruno,PIX,1697.3
+2026-04-27,1063,Thiago Ribeiro,Teclado Mecânico,Periféricos,339.29,5,NORTE,Lucas,Boleto,1696.45
+2026-04-25,1064,Pedro Henrique,Teclado Mecânico,Periféricos,335.59,4,NORDESTE,Bruno,Boleto,1342.36
+2026-03-12,1065,Lucas Martins,AirPods,Áudio,1395.69,2,NORTE,Ana,Boleto,2791.38
+2026-03-15,1066,João Pedro,Monitor 24,Eletrônicos,1145.21,3,SUL,Bruno,PIX,3435.63
+2026-04-09,1067,Beatriz Oliveira,Teclado Mecânico,Periféricos,333.21,1,NORTE,Camila,Boleto,333.21
+2026-04-30,1068,Leonardo Santos,SSD 1TB,Hardware,474.48,4,CENTRO-OESTE,Ana,Boleto,1897.92
+2026-04-08,1069,Juliana Castro,Processador Ryzen,Hardware,1622.12,3,NORTE,Lucas,Boleto,4866.36
+2026-05-20,1070,Patricia Gomes,Notebook Acer,Eletrônicos,3994.38,4,NORDESTE,Lucas,Cartão,15977.52
+2026-01-08,1071,Amanda Rocha,SSD 1TB,Hardware,502.96,4,NORTE,Bruno,Boleto,2011.84
+2026-05-17,1072,Carlos Silva,Notebook Dell,Eletrônicos,4866.24,5,SUDESTE,Lucas,PIX,24331.199999999997
+2026-04-29,1073,Thiago Ribeiro,Teclado Mecânico,Periféricos,291.22,4,SUL,Lucas,Cartão,1164.88
+2026-03-28,1074,Lucas Martins,SSD 1TB,Hardware,496.94,4,SUDESTE,Lucas,PIX,1987.76
+2026-05-19,1075,Patricia Gomes,Notebook Dell,Eletrônicos,4949.92,3,SUDESTE,Ana,PIX,14849.76
+2026-03-05,1076,Rafael Costa,Monitor 24,Eletrônicos,1281.41,5,SUL,Bruno,Cartão,6407.05
+2026-06-21,1077,Pedro Henrique,Mouse Gamer,Periféricos,151.92,2,NORDESTE,Camila,PIX,303.84
+2026-06-05,1078,Amanda Rocha,Notebook Acer,Eletrônicos,4043.16,1,NORDESTE,Ana,Boleto,4043.16
+2026-01-07,1079,Leonardo Santos,Cadeira Gamer,Móveis,1827.29,4,SUL,Ana,Boleto,7309.16
+2026-06-26,1080,Fernanda Lima,Monitor 24,Eletrônicos,1104.46,3,CENTRO-OESTE,Ana,Cartão,3313.38
+2026-05-17,1081,Thiago Ribeiro,SSD 1TB,Hardware,536.8,1,SUDESTE,Lucas,Cartão,536.8
+2026-01-28,1082,Rafael Costa,SSD 1TB,Hardware,567.92,4,NORTE,Bruno,Boleto,2271.68
+2026-05-14,1083,Carla Mendes,Cadeira Gamer,Móveis,1841.73,5,NORTE,Lucas,Boleto,9208.65
+2026-06-01,1084,João Pedro,Cadeira Gamer,Móveis,1736.03,2,NORDESTE,Lucas,PIX,3472.06
+2026-04-29,1085,Thiago Ribeiro,Notebook Acer,Eletrônicos,3781.65,4,SUDESTE,Lucas,Cartão,15126.6
+2026-02-16,1086,Thiago Ribeiro,Processador Ryzen,Hardware,1696.36,3,NORDESTE,Camila,Boleto,5089.08
+2026-01-03,1087,Patricia Gomes,AirPods,Áudio,1525.46,1,NORTE,Lucas,Boleto,1525.46
+2026-03-03,1088,Pedro Henrique,Processador Ryzen,Hardware,1852.53,4,SUDESTE,Ana,Cartão,7410.12
+2026-02-26,1089,Vanessa Melo,SSD 1TB,Hardware,539.95,3,NORTE,Camila,Cartão,1619.8500000000001
+2026-05-21,1090,Lucas Martins,Headset,Áudio,271.7,4,NORDESTE,Camila,PIX,1086.8
+2026-01-31,1091,Amanda Rocha,Monitor 24,Eletrônicos,1155.73,5,SUL,Bruno,Boleto,5778.65
+2026-05-04,1092,Juliana Castro,Cadeira Gamer,Móveis,1880.85,5,SUDESTE,Bruno,Cartão,9404.25
+2026-02-28,1093,Rafael Costa,Headset,Áudio,262.05,1,NORDESTE,Ana,PIX,262.05
+2026-05-22,1094,Carla Mendes,Cadeira Gamer,Móveis,1871.07,2,SUDESTE,Ana,Boleto,3742.14
+2026-03-14,1095,Amanda Rocha,Processador Ryzen,Hardware,1792.34,3,SUDESTE,Camila,Cartão,5377.0199999999995
+2026-01-30,1096,Marina Souza,Mouse Gamer,Periféricos,147.02,1,SUL,Bruno,Boleto,147.02
+2026-03-19,1097,Beatriz Oliveira,Mouse Gamer,Periféricos,164.82,1,CENTRO-OESTE,Bruno,Boleto,164.82
+2026-04-08,1098,Beatriz Oliveira,Processador Ryzen,Hardware,1947.06,3,NORDESTE,Ana,Boleto,5841.18
+2026-01-26,1099,João Pedro,Monitor 24,Eletrônicos,1230.12,3,SUL,Bruno,PIX,3690.3599999999997
+2026-05-22,1100,Pedro Henrique,Mouse Gamer,Periféricos,139.7,4,CENTRO-OESTE,Lucas,Cartão,558.8
+2026-01-09,1101,Pedro Henrique,Monitor 24,Eletrônicos,1149.15,3,SUDESTE,Bruno,Cartão,3447.4500000000003
+2026-06-10,1102,Beatriz Oliveira,Notebook Acer,Eletrônicos,3819.28,2,SUDESTE,Bruno,Boleto,7638.56
+2026-02-08,1103,Marina Souza,Cadeira Gamer,Móveis,1917.59,1,SUL,Camila,Boleto,1917.59
+2026-05-26,1104,Juliana Castro,Cadeira Gamer,Móveis,1778.1,4,NORTE,Camila,Boleto,7112.4
+2026-05-19,1105,Marina Souza,Processador Ryzen,Hardware,1777.59,5,NORTE,Camila,Boleto,8887.949999999999
+2026-03-06,1106,Carlos Silva,Notebook Dell,Eletrônicos,4132.19,5,NORDESTE,Ana,PIX,20660.949999999997
+2026-05-01,1107,Amanda Rocha,AirPods,Áudio,1442.42,3,CENTRO-OESTE,Lucas,Boleto,4327.26
+2026-05-06,1108,Thiago Ribeiro,Mouse Gamer,Periféricos,149.1,4,NORDESTE,Ana,PIX,596.4
+2026-03-26,1109,Leonardo Santos,SSD 1TB,Hardware,540.14,3,CENTRO-OESTE,Ana,Cartão,1620.42
+2026-01-23,1110,Leonardo Santos,Headset,Áudio,266.13,1,CENTRO-OESTE,Ana,Boleto,266.13
+2026-05-19,1111,Vanessa Melo,Processador Ryzen,Hardware,1768.77,2,CENTRO-OESTE,Lucas,Boleto,3537.54
+2026-04-24,1112,Rafael Costa,Notebook Dell,Eletrônicos,4233.2,5,NORDESTE,Lucas,Boleto,21166.0
+2026-05-05,1113,Patricia Gomes,Mouse Gamer,Periféricos,135.87,5,SUL,Camila,Boleto,679.35
+2026-01-04,1114,Fernanda Lima,AirPods,Áudio,1374.24,2,NORTE,Ana,Boleto,2748.48
+2026-02-09,1115,Lucas Martins,Processador Ryzen,Hardware,1955.76,3,NORTE,Lucas,Cartão,5867.28
+2026-03-04,1116,Gabriel Alves,Processador Ryzen,Hardware,1818.46,4,CENTRO-OESTE,Bruno,PIX,7273.84
+2026-03-12,1117,Lucas Martins,SSD 1TB,Hardware,503.35,5,SUDESTE,Camila,Boleto,2516.75
+2026-03-18,1118,Rafael Costa,Notebook Acer,Eletrônicos,3759.14,4,NORTE,Lucas,Cartão,15036.56
+2026-03-27,1119,Pedro Henrique,AirPods,Áudio,1473.6,4,NORDESTE,Bruno,Boleto,5894.4
+2026-03-03,1120,Marina Souza,Notebook Acer,Eletrônicos,3613.4,4,NORDESTE,Lucas,Boleto,14453.6
+2026-04-08,1121,Carla Mendes,SSD 1TB,Hardware,570.8,2,SUDESTE,Bruno,Boleto,1141.6
+2026-06-01,1122,Fernanda Lima,Headset,Áudio,300.7,4,CENTRO-OESTE,Lucas,PIX,1202.8
+2026-02-06,1123,João Pedro,SSD 1TB,Hardware,558.58,2,NORTE,Camila,Cartão,1117.16
+2026-06-09,1124,Leonardo Santos,SSD 1TB,Hardware,535.58,3,NORDESTE,Lucas,Boleto,1606.7400000000002
+2026-01-10,1125,Patricia Gomes,Notebook Acer,Eletrônicos,3380.63,3,SUDESTE,Lucas,PIX,10141.89
+2026-06-12,1126,Carlos Silva,Mouse Gamer,Periféricos,148.31,3,SUDESTE,Camila,PIX,444.93
+2026-03-17,1127,Patricia Gomes,Headset,Áudio,272.99,2,CENTRO-OESTE,Lucas,Boleto,545.98
+2026-06-24,1128,Leonardo Santos,Teclado Mecânico,Periféricos,298.88,1,CENTRO-OESTE,Bruno,Cartão,298.88
+2026-05-30,1129,Pedro Henrique,Teclado Mecânico,Periféricos,302.86,3,NORDESTE,Ana,Cartão,908.58
+2026-03-15,1130,Vanessa Melo,AirPods,Áudio,1304.23,4,CENTRO-OESTE,Camila,Boleto,5216.92
+2026-04-19,1131,Gabriel Alves,Cadeira Gamer,Móveis,1784.46,3,NORTE,Lucas,PIX,5353.38
+2026-03-02,1132,Juliana Castro,SSD 1TB,Hardware,527.48,5,NORDESTE,Ana,Boleto,2637.4
+2026-04-12,1133,Carla Mendes,Cadeira Gamer,Móveis,1622.92,1,NORDESTE,Bruno,Boleto,1622.92
+2026-04-01,1134,Lucas Martins,Monitor 24,Eletrônicos,1232.79,5,SUL,Ana,Boleto,6163.95
+2026-06-15,1135,Marina Souza,Notebook Dell,Eletrônicos,4328.04,4,CENTRO-OESTE,Camila,Boleto,17312.16
+2026-02-03,1136,Beatriz Oliveira,Mouse Gamer,Periféricos,162.29,3,SUL,Bruno,PIX,486.87
+2026-05-19,1137,Amanda Rocha,Headset,Áudio,281.73,3,NORDESTE,Lucas,Cartão,845.19
+2026-03-28,1138,Rafael Costa,Mouse Gamer,Periféricos,149.05,1,SUL,Lucas,Boleto,149.05
+2026-04-04,1139,Lucas Martins,Mouse Gamer,Periféricos,158.72,1,CENTRO-OESTE,Ana,Cartão,158.72
+2026-04-05,1140,Fernanda Lima,Cadeira Gamer,Móveis,1830.44,3,SUL,Lucas,PIX,5491.32
+2026-06-08,1141,Patricia Gomes,AirPods,Áudio,1351.84,5,SUDESTE,Lucas,Boleto,6759.2
+2026-03-19,1142,Marina Souza,SSD 1TB,Hardware,480.13,1,NORDESTE,Lucas,PIX,480.13
+2026-01-25,1143,Leonardo Santos,Monitor 24,Eletrônicos,1292.94,2,NORTE,Camila,Boleto,2585.88
+2026-06-28,1144,Beatriz Oliveira,AirPods,Áudio,1377.36,2,SUDESTE,Lucas,Boleto,2754.72
+2026-04-15,1145,Gabriel Alves,Cadeira Gamer,Móveis,1631.78,3,NORTE,Lucas,PIX,4895.34
+2026-04-03,1146,Vanessa Melo,Mouse Gamer,Periféricos,164.43,3,SUDESTE,Lucas,Cartão,493.29
+2026-02-18,1147,João Pedro,Mouse Gamer,Periféricos,163.47,4,SUL,Ana,PIX,653.88
+2026-03-27,1148,Gabriel Alves,Monitor 24,Eletrônicos,1317.32,5,SUDESTE,Bruno,Boleto,6586.599999999999
+2026-02-25,1149,Carlos Silva,Monitor 24,Eletrônicos,1158.85,2,NORDESTE,Bruno,PIX,2317.7
+2026-05-19,1150,Carlos Silva,Cadeira Gamer,Móveis,1907.46,1,SUL,Ana,Cartão,1907.46
+2026-03-02,1151,Lucas Martins,Notebook Acer,Eletrônicos,3569.59,2,SUDESTE,Bruno,Boleto,7139.18
+2026-04-18,1152,Carla Mendes,AirPods,Áudio,1291.82,1,NORTE,Camila,Boleto,1291.82
+2026-06-01,1153,Marina Souza,Mouse Gamer,Periféricos,148.56,2,CENTRO-OESTE,Camila,Cartão,297.12
+2026-06-14,1154,Leonardo Santos,Notebook Dell,Eletrônicos,4104.74,4,NORTE,Ana,Cartão,16418.96
+2026-04-24,1155,Rafael Costa,Mouse Gamer,Periféricos,161.98,3,SUDESTE,Bruno,Cartão,485.93999999999994
+2026-06-09,1156,Leonardo Santos,Notebook Acer,Eletrônicos,3735.78,3,CENTRO-OESTE,Camila,Cartão,11207.34
+2026-05-10,1157,Gabriel Alves,Notebook Acer,Eletrônicos,3648.35,1,NORTE,Lucas,PIX,3648.35
+2026-04-16,1158,Beatriz Oliveira,Headset,Áudio,298.34,4,SUDESTE,Camila,Cartão,1193.36
+2026-03-22,1159,Carla Mendes,Cadeira Gamer,Móveis,1754.75,2,SUDESTE,Ana,PIX,3509.5
+2026-01-24,1160,Rafael Costa,SSD 1TB,Hardware,478.04,3,CENTRO-OESTE,Ana,Boleto,1434.1200000000001
+2026-05-24,1161,Beatriz Oliveira,AirPods,Áudio,1352.3,1,NORDESTE,Lucas,Boleto,1352.3
+2026-01-14,1162,Fernanda Lima,Cadeira Gamer,Móveis,1836.15,3,CENTRO-OESTE,Bruno,PIX,5508.450000000001
+2026-06-18,1163,Vanessa Melo,Processador Ryzen,Hardware,1700.73,1,CENTRO-OESTE,Camila,PIX,1700.73
+2026-03-13,1164,Carlos Silva,Notebook Acer,Eletrônicos,3497.36,4,CENTRO-OESTE,Camila,PIX,13989.44
+2026-02-16,1165,Thiago Ribeiro,Cadeira Gamer,Móveis,1872.97,3,NORDESTE,Ana,PIX,5618.91
+2026-02-06,1166,Rafael Costa,Notebook Acer,Eletrônicos,3816.44,1,SUDESTE,Ana,Boleto,3816.44
+2026-05-16,1167,Thiago Ribeiro,Monitor 24,Eletrônicos,1170.29,4,SUL,Camila,Cartão,4681.16
+2026-03-25,1168,Rafael Costa,Notebook Acer,Eletrônicos,3771.21,1,SUL,Ana,Boleto,3771.21
+2026-01-21,1169,Carla Mendes,Cadeira Gamer,Móveis,1779.52,4,CENTRO-OESTE,Lucas,Cartão,7118.08
+2026-03-11,1170,Vanessa Melo,Monitor 24,Eletrônicos,1261.19,1,NORTE,Ana,Cartão,1261.19
+2026-06-23,1171,Marina Souza,Notebook Acer,Eletrônicos,3690.11,3,SUL,Lucas,Boleto,11070.33
+2026-01-15,1172,Rafael Costa,Notebook Dell,Eletrônicos,4233.98,2,NORDESTE,Camila,Cartão,8467.96
+2026-01-31,1173,Amanda Rocha,Notebook Dell,Eletrônicos,4497.65,4,SUL,Lucas,Boleto,17990.6
+2026-06-30,1174,João Pedro,Monitor 24,Eletrônicos,1200.06,3,NORTE,Ana,Cartão,3600.18
+2026-01-05,1175,Beatriz Oliveira,Processador Ryzen,Hardware,1951.62,3,CENTRO-OESTE,Lucas,Boleto,5854.86
+2026-06-13,1176,Carlos Silva,SSD 1TB,Hardware,498.11,4,NORDESTE,Bruno,Boleto,1992.44
+2026-04-28,1177,Patricia Gomes,Headset,Áudio,256.94,1,NORTE,Lucas,Boleto,256.94
+2026-01-21,1178,Patricia Gomes,SSD 1TB,Hardware,558.53,3,NORDESTE,Bruno,PIX,1675.59
+2026-05-11,1179,Vanessa Melo,Mouse Gamer,Periféricos,150.92,2,NORDESTE,Bruno,PIX,301.84
+2026-01-27,1180,Rafael Costa,Teclado Mecânico,Periféricos,304.38,2,SUDESTE,Bruno,Boleto,608.76
+2026-05-07,1181,Pedro Henrique,Processador Ryzen,Hardware,1891.6,5,CENTRO-OESTE,Camila,Boleto,9458.0
+2026-03-22,1182,Pedro Henrique,Teclado Mecânico,Periféricos,316.14,4,NORDESTE,Camila,Boleto,1264.56
+2026-01-15,1183,Pedro Henrique,Headset,Áudio,280.41,3,NORTE,Ana,PIX,841.23
+2026-04-05,1184,Leonardo Santos,Cadeira Gamer,Móveis,1647.62,1,NORTE,Ana,Cartão,1647.62
+2026-05-27,1185,Rafael Costa,Monitor 24,Eletrônicos,1157.17,4,SUDESTE,Lucas,PIX,4628.68
+2026-03-29,1186,Marina Souza,Mouse Gamer,Periféricos,150.14,2,SUL,Lucas,Cartão,300.28
+2026-05-15,1187,Vanessa Melo,AirPods,Áudio,1430.75,3,NORDESTE,Lucas,Cartão,4292.25
+2026-03-28,1188,João Pedro,Notebook Acer,Eletrônicos,3368.75,3,NORDESTE,Ana,Boleto,10106.25
+2026-06-23,1189,Rafael Costa,SSD 1TB,Hardware,497.55,5,NORDESTE,Ana,Boleto,2487.75
+2026-06-19,1190,Leonardo Santos,Teclado Mecânico,Periféricos,346.67,3,SUL,Ana,Cartão,1040.01
+2026-05-24,1191,Rafael Costa,SSD 1TB,Hardware,534.92,3,CENTRO-OESTE,Ana,Boleto,1604.7599999999998
+2026-06-21,1192,Vanessa Melo,SSD 1TB,Hardware,520.88,1,NORDESTE,Bruno,PIX,520.88
+2026-03-29,1193,Rafael Costa,Processador Ryzen,Hardware,1689.12,2,SUDESTE,Camila,PIX,3378.24
+2026-05-10,1194,Marina Souza,AirPods,Áudio,1493.83,5,NORDESTE,Bruno,Boleto,7469.15
+2026-04-07,1195,Amanda Rocha,Teclado Mecânico,Periféricos,298.38,5,NORTE,Ana,Cartão,1491.9
+2026-04-04,1196,Juliana Castro,Monitor 24,Eletrônicos,1312.7,5,NORTE,Bruno,Boleto,6563.5
+2026-03-03,1197,Gabriel Alves,Cadeira Gamer,Móveis,1967.61,4,NORDESTE,Lucas,Cartão,7870.44
+2026-03-14,1198,Amanda Rocha,SSD 1TB,Hardware,520.3,4,SUL,Bruno,Cartão,2081.2
+2026-01-14,1199,Fernanda Lima,Processador Ryzen,Hardware,1934.68,5,CENTRO-OESTE,Ana,Cartão,9673.4
+2026-01-22,1200,Rafael Costa,Teclado Mecânico,Periféricos,305.46,5,NORTE,Ana,PIX,1527.3
+2026-04-26,1201,Marina Souza,Headset,Áudio,304.11,4,NORTE,Camila,PIX,1216.44
+2026-04-09,1202,Thiago Ribeiro,Mouse Gamer,Periféricos,146.25,1,SUDESTE,Camila,PIX,146.25
+2026-02-05,1203,Rafael Costa,Notebook Dell,Eletrônicos,4308.19,4,NORTE,Lucas,Boleto,17232.76
+2026-01-02,1204,Rafael Costa,Mouse Gamer,Periféricos,135.57,2,CENTRO-OESTE,Lucas,PIX,271.14
+2026-03-15,1205,Patricia Gomes,Monitor 24,Eletrônicos,1152.28,1,NORTE,Lucas,PIX,1152.28
+2026-01-29,1206,Patricia Gomes,Processador Ryzen,Hardware,1834.83,1,SUL,Camila,Cartão,1834.83
+2026-01-01,1207,Beatriz Oliveira,Notebook Acer,Eletrônicos,3591.08,5,SUL,Ana,Boleto,17955.4
+2026-04-03,1208,Carlos Silva,Mouse Gamer,Periféricos,163.6,5,NORTE,Lucas,PIX,818.0
+2026-06-12,1209,Carlos Silva,SSD 1TB,Hardware,570.03,3,NORDESTE,Ana,Cartão,1710.09
+2026-03-03,1210,Rafael Costa,Mouse Gamer,Periféricos,158.15,3,SUDESTE,Camila,Boleto,474.45000000000005
+2026-03-28,1211,Carla Mendes,Teclado Mecânico,Periféricos,341.14,4,SUL,Bruno,PIX,1364.56
+2026-04-28,1212,Gabriel Alves,Notebook Dell,Eletrônicos,4314.1,1,SUDESTE,Camila,Cartão,4314.1
+2026-05-12,1213,Carla Mendes,SSD 1TB,Hardware,570.87,5,NORDESTE,Ana,Boleto,2854.35
+2026-02-18,1214,Thiago Ribeiro,Cadeira Gamer,Móveis,1748.51,1,NORDESTE,Ana,Cartão,1748.51
+2026-04-22,1215,Thiago Ribeiro,SSD 1TB,Hardware,545.3,4,SUL,Lucas,Boleto,2181.2
+2026-05-08,1216,Lucas Martins,Headset,Áudio,303.76,5,SUDESTE,Lucas,PIX,1518.8
+2026-04-21,1217,Juliana Castro,Notebook Acer,Eletrônicos,4066.37,2,NORDESTE,Ana,PIX,8132.74
+2026-03-25,1218,Beatriz Oliveira,Cadeira Gamer,Móveis,1730.34,5,SUL,Lucas,Cartão,8651.699999999999
+2026-04-25,1219,Beatriz Oliveira,Notebook Dell,Eletrônicos,4704.13,3,NORDESTE,Ana,PIX,14112.39
+2026-06-21,1220,Carlos Silva,SSD 1TB,Hardware,505.78,2,SUL,Lucas,PIX,1011.56
+2026-02-02,1221,Vanessa Melo,Mouse Gamer,Periféricos,142.08,3,NORTE,Ana,Boleto,426.24
+2026-02-09,1222,Pedro Henrique,Processador Ryzen,Hardware,1961.58,3,SUDESTE,Bruno,Boleto,5884.74
+2026-04-04,1223,Patricia Gomes,SSD 1TB,Hardware,500.7,3,SUDESTE,Ana,Boleto,1502.1
+2026-02-17,1224,Fernanda Lima,Processador Ryzen,Hardware,1806.39,5,NORDESTE,Camila,Boleto,9031.95
+2026-04-25,1225,Carla Mendes,Monitor 24,Eletrônicos,1319.13,3,SUL,Ana,PIX,3957.3900000000003
+2026-01-19,1226,João Pedro,Processador Ryzen,Hardware,1682.16,4,NORDESTE,Camila,Boleto,6728.64
+2026-01-17,1227,Amanda Rocha,AirPods,Áudio,1411.81,3,SUL,Camila,Boleto,4235.43
+2026-02-27,1228,Patricia Gomes,Mouse Gamer,Periféricos,164.55,2,NORTE,Ana,Cartão,329.1
+2026-05-22,1229,Rafael Costa,Notebook Acer,Eletrônicos,3602.99,5,CENTRO-OESTE,Ana,PIX,18014.949999999997
+2026-03-21,1230,Beatriz Oliveira,SSD 1TB,Hardware,571.96,4,NORTE,Ana,PIX,2287.84
+2026-03-23,1231,Vanessa Melo,Mouse Gamer,Periféricos,148.5,5,SUL,Bruno,PIX,742.5
+2026-04-21,1232,Fernanda Lima,AirPods,Áudio,1515.0,1,CENTRO-OESTE,Bruno,Cartão,1515.0
+2026-02-12,1233,Vanessa Melo,Teclado Mecânico,Periféricos,308.65,2,CENTRO-OESTE,Camila,PIX,617.3
+2026-03-06,1234,Lucas Martins,Monitor 24,Eletrônicos,1232.41,5,SUL,Camila,Boleto,6162.05
+2026-05-17,1235,Rafael Costa,Mouse Gamer,Periféricos,150.08,2,SUL,Camila,Boleto,300.16
+2026-01-11,1236,Lucas Martins,Notebook Dell,Eletrônicos,4123.1,5,SUL,Lucas,Boleto,20615.5
+2026-06-13,1237,Juliana Castro,Notebook Dell,Eletrônicos,4498.23,5,NORDESTE,Lucas,PIX,22491.149999999998
+2026-06-25,1238,Marina Souza,SSD 1TB,Hardware,498.93,1,SUL,Lucas,Cartão,498.93
+2026-05-04,1239,Rafael Costa,Processador Ryzen,Hardware,1693.45,5,NORDESTE,Camila,Boleto,8467.25
+2026-03-30,1240,Fernanda Lima,SSD 1TB,Hardware,481.6,3,NORDESTE,Bruno,Cartão,1444.8000000000002
+2026-02-01,1241,Fernanda Lima,Cadeira Gamer,Móveis,1781.85,2,SUDESTE,Camila,Cartão,3563.7
+2026-06-07,1242,Thiago Ribeiro,SSD 1TB,Hardware,493.82,2,CENTRO-OESTE,Camila,PIX,987.64
+2026-02-10,1243,Carla Mendes,Processador Ryzen,Hardware,1978.55,4,NORDESTE,Lucas,PIX,7914.2
+2026-01-24,1244,Gabriel Alves,SSD 1TB,Hardware,520.57,2,CENTRO-OESTE,Camila,PIX,1041.14
+2026-01-13,1245,Juliana Castro,Cadeira Gamer,Móveis,1798.16,4,CENTRO-OESTE,Ana,PIX,7192.64
+2026-04-21,1246,Leonardo Santos,Teclado Mecânico,Periféricos,344.48,3,NORDESTE,Ana,Cartão,1033.44
+2026-01-14,1247,Juliana Castro,Notebook Acer,Eletrônicos,3745.74,3,SUDESTE,Lucas,Boleto,11237.22
+2026-04-26,1248,Fernanda Lima,AirPods,Áudio,1338.32,5,SUL,Ana,Cartão,6691.599999999999
+2026-04-06,1249,Rafael Costa,Headset,Áudio,283.24,3,SUL,Lucas,Boleto,849.72
+2026-01-11,1250,Carla Mendes,Notebook Dell,Eletrônicos,4085.02,3,CENTRO-OESTE,Lucas,PIX,12255.06
+2026-06-05,1251,Thiago Ribeiro,AirPods,Áudio,1299.14,5,SUL,Lucas,Boleto,6495.700000000001
+2026-03-18,1252,Carla Mendes,Notebook Acer,Eletrônicos,3578.92,5,CENTRO-OESTE,Camila,Cartão,17894.6
+2026-01-05,1253,Beatriz Oliveira,Headset,Áudio,270.55,1,CENTRO-OESTE,Camila,Boleto,270.55
+2026-06-26,1254,Patricia Gomes,Notebook Dell,Eletrônicos,4587.22,3,SUDESTE,Lucas,PIX,13761.66
+2026-05-15,1255,Rafael Costa,Notebook Acer,Eletrônicos,3903.21,4,SUL,Ana,Boleto,15612.84
+2026-06-29,1256,Thiago Ribeiro,Mouse Gamer,Periféricos,140.72,4,NORTE,Bruno,Cartão,562.88
+2026-06-26,1257,Carla Mendes,Monitor 24,Eletrônicos,1178.49,5,SUDESTE,Bruno,Boleto,5892.45
+2026-02-23,1258,Leonardo Santos,AirPods,Áudio,1351.01,4,NORDESTE,Bruno,Cartão,5404.04
+2026-05-17,1259,Carla Mendes,Headset,Áudio,282.59,3,SUL,Bruno,Cartão,847.77
+2026-05-23,1260,Juliana Castro,Cadeira Gamer,Móveis,1700.95,3,SUL,Lucas,Cartão,5102.85
+2026-05-03,1261,Juliana Castro,Headset,Áudio,283.39,3,SUDESTE,Lucas,Cartão,850.17
+2026-03-30,1262,João Pedro,Teclado Mecânico,Periféricos,306.59,3,NORDESTE,Lucas,Boleto,919.77
+2026-03-07,1263,Lucas Martins,Processador Ryzen,Hardware,1697.04,5,CENTRO-OESTE,Camila,PIX,8485.2
+2026-01-28,1264,Patricia Gomes,Notebook Acer,Eletrônicos,3878.26,2,SUDESTE,Bruno,Boleto,7756.52
+2026-03-01,1265,Carla Mendes,Notebook Dell,Eletrônicos,4140.18,3,SUDESTE,Bruno,PIX,12420.54
+2026-05-21,1266,Carla Mendes,Teclado Mecânico,Periféricos,314.04,4,SUL,Camila,Cartão,1256.16
+2026-03-15,1267,Patricia Gomes,Notebook Dell,Eletrônicos,4867.14,1,CENTRO-OESTE,Ana,PIX,4867.14
+2026-04-17,1268,Leonardo Santos,Teclado Mecânico,Periféricos,347.77,1,NORTE,Bruno,Boleto,347.77
+2026-03-16,1269,Fernanda Lima,Notebook Dell,Eletrônicos,4058.34,5,NORDESTE,Camila,Cartão,20291.7
+2026-06-14,1270,Pedro Henrique,AirPods,Áudio,1406.81,2,NORDESTE,Bruno,PIX,2813.62
+2026-03-26,1271,Amanda Rocha,Teclado Mecânico,Periféricos,334.79,3,SUDESTE,Camila,Cartão,1004.3700000000001
+2026-05-26,1272,Beatriz Oliveira,Monitor 24,Eletrônicos,1122.12,4,CENTRO-OESTE,Camila,PIX,4488.48
+2026-04-13,1273,Carla Mendes,Mouse Gamer,Periféricos,140.54,2,NORDESTE,Bruno,PIX,281.08
+2026-03-08,1274,Thiago Ribeiro,SSD 1TB,Hardware,492.49,3,NORDESTE,Ana,Cartão,1477.47
+2026-06-17,1275,Fernanda Lima,Headset,Áudio,290.8,1,NORTE,Camila,PIX,290.8
+2026-04-14,1276,Fernanda Lima,AirPods,Áudio,1518.47,3,NORDESTE,Camila,Boleto,4555.41
+2026-02-26,1277,Rafael Costa,Monitor 24,Eletrônicos,1309.77,4,NORTE,Camila,Cartão,5239.08
+2026-06-29,1278,Gabriel Alves,AirPods,Áudio,1515.58,5,SUL,Ana,Boleto,7577.9
+2026-04-25,1279,Fernanda Lima,AirPods,Áudio,1457.05,1,SUDESTE,Bruno,Boleto,1457.05
+2026-05-18,1280,Pedro Henrique,Teclado Mecânico,Periféricos,298.53,5,SUDESTE,Bruno,Boleto,1492.6499999999999
+2026-05-30,1281,Pedro Henrique,Processador Ryzen,Hardware,1652.74,5,SUDESTE,Lucas,PIX,8263.7
+2026-05-12,1282,Pedro Henrique,SSD 1TB,Hardware,515.51,1,NORDESTE,Ana,Cartão,515.51
+2026-03-07,1283,João Pedro,Notebook Dell,Eletrônicos,4721.22,5,SUDESTE,Lucas,Cartão,23606.100000000002
+2026-06-29,1284,João Pedro,Mouse Gamer,Periféricos,151.23,1,NORTE,Ana,Cartão,151.23
+2026-04-15,1285,Vanessa Melo,Teclado Mecânico,Periféricos,337.21,4,NORTE,Lucas,Cartão,1348.84
+2026-04-07,1286,Rafael Costa,Mouse Gamer,Periféricos,155.48,5,NORDESTE,Ana,PIX,777.4
+2026-05-18,1287,Carlos Silva,SSD 1TB,Hardware,523.0,2,SUDESTE,Camila,Cartão,1046.0
+2026-06-22,1288,Patricia Gomes,AirPods,Áudio,1378.76,4,SUL,Lucas,Cartão,5515.04
+2026-02-09,1289,Marina Souza,Cadeira Gamer,Móveis,1687.85,1,NORTE,Ana,PIX,1687.85
+2026-02-22,1290,Pedro Henrique,Mouse Gamer,Periféricos,138.03,1,CENTRO-OESTE,Ana,PIX,138.03
+2026-01-12,1291,Gabriel Alves,SSD 1TB,Hardware,513.65,5,SUDESTE,Bruno,Boleto,2568.25
+2026-03-16,1292,Thiago Ribeiro,Monitor 24,Eletrônicos,1275.79,5,CENTRO-OESTE,Camila,PIX,6378.95
+2026-03-19,1293,Patricia Gomes,Teclado Mecânico,Periféricos,351.08,5,NORTE,Camila,Cartão,1755.3999999999999
+2026-01-16,1294,Beatriz Oliveira,AirPods,Áudio,1525.59,2,CENTRO-OESTE,Lucas,PIX,3051.18
+2026-03-30,1295,Beatriz Oliveira,SSD 1TB,Hardware,549.72,3,NORTE,Bruno,Cartão,1649.16
+2026-04-07,1296,Patricia Gomes,Teclado Mecânico,Periféricos,336.28,4,SUL,Camila,Boleto,1345.12
+2026-02-06,1297,Beatriz Oliveira,Processador Ryzen,Hardware,1949.31,5,NORTE,Bruno,Cartão,9746.55
+2026-03-04,1298,Pedro Henrique,Cadeira Gamer,Móveis,1693.2,1,NORDESTE,Ana,Boleto,1693.2
+2026-02-18,1299,Marina Souza,Notebook Dell,Eletrônicos,4291.62,5,SUDESTE,Bruno,Boleto,21458.1
+2026-06-21,1300,Thiago Ribeiro,AirPods,Áudio,1320.76,2,NORDESTE,Ana,PIX,2641.52
+2026-02-18,1301,Patricia Gomes,Mouse Gamer,Periféricos,157.41,4,CENTRO-OESTE,Bruno,Cartão,629.64
+2026-03-03,1302,Leonardo Santos,AirPods,Áudio,1350.05,3,NORTE,Camila,Cartão,4050.1499999999996
+2026-03-08,1303,Pedro Henrique,Headset,Áudio,280.72,4,SUDESTE,Lucas,Cartão,1122.88
+2026-02-22,1304,Patricia Gomes,Headset,Áudio,269.52,1,SUL,Ana,Cartão,269.52
+2026-05-22,1305,Juliana Castro,Notebook Acer,Eletrônicos,3758.57,4,SUL,Bruno,Cartão,15034.28
+2026-02-28,1306,Carla Mendes,SSD 1TB,Hardware,527.26,2,CENTRO-OESTE,Camila,Cartão,1054.52
+2026-05-06,1307,Amanda Rocha,Processador Ryzen,Hardware,1785.9,3,SUL,Lucas,PIX,5357.700000000001
+2026-05-19,1308,Marina Souza,Notebook Dell,Eletrônicos,4521.55,1,SUDESTE,Lucas,PIX,4521.55
+2026-06-11,1309,Carlos Silva,Monitor 24,Eletrônicos,1096.31,2,SUL,Lucas,Cartão,2192.62
+2026-01-16,1310,Carla Mendes,Notebook Acer,Eletrônicos,3801.92,5,NORTE,Ana,PIX,19009.6
+2026-05-17,1311,Lucas Martins,AirPods,Áudio,1375.17,1,CENTRO-OESTE,Camila,PIX,1375.17
+2026-05-09,1312,Fernanda Lima,SSD 1TB,Hardware,551.84,2,SUDESTE,Bruno,PIX,1103.68
+2026-02-19,1313,Lucas Martins,Notebook Acer,Eletrônicos,3719.58,3,NORTE,Ana,Cartão,11158.74
+2026-04-14,1314,Juliana Castro,Processador Ryzen,Hardware,1823.4,2,SUDESTE,Ana,PIX,3646.8
+2026-04-14,1315,Marina Souza,SSD 1TB,Hardware,507.23,4,SUDESTE,Bruno,PIX,2028.92
+2026-05-08,1316,Fernanda Lima,SSD 1TB,Hardware,535.07,3,CENTRO-OESTE,Ana,PIX,1605.21
+2026-02-24,1317,João Pedro,Notebook Acer,Eletrônicos,3681.87,1,NORDESTE,Ana,PIX,3681.87
+2026-03-22,1318,Rafael Costa,Notebook Dell,Eletrônicos,4915.32,5,NORTE,Ana,Cartão,24576.6
+2026-02-11,1319,Thiago Ribeiro,Notebook Acer,Eletrônicos,3507.95,4,NORTE,Bruno,Boleto,14031.8
+2026-01-21,1320,Marina Souza,AirPods,Áudio,1468.73,3,SUDESTE,Lucas,PIX,4406.1900000000005
+2026-01-20,1321,Leonardo Santos,Headset,Áudio,285.89,5,NORDESTE,Ana,Boleto,1429.4499999999998
+2026-03-11,1322,Leonardo Santos,Processador Ryzen,Hardware,1796.62,3,NORTE,Bruno,Boleto,5389.86
+2026-05-30,1323,Juliana Castro,SSD 1TB,Hardware,476.91,5,SUL,Ana,PIX,2384.55
+2026-03-10,1324,Leonardo Santos,Teclado Mecânico,Periféricos,312.32,2,NORDESTE,Camila,PIX,624.64
+2026-01-24,1325,Vanessa Melo,Notebook Dell,Eletrônicos,4898.66,4,NORDESTE,Ana,PIX,19594.64
+2026-01-23,1326,Beatriz Oliveira,Teclado Mecânico,Periféricos,315.58,5,SUDESTE,Ana,PIX,1577.8999999999999
+2026-04-01,1327,Thiago Ribeiro,AirPods,Áudio,1286.06,5,NORTE,Ana,Cartão,6430.299999999999
+2026-04-16,1328,Patricia Gomes,SSD 1TB,Hardware,549.03,5,CENTRO-OESTE,Bruno,Boleto,2745.1499999999996
+2026-04-08,1329,Lucas Martins,Teclado Mecânico,Periféricos,296.89,3,NORTE,Bruno,PIX,890.67
+2026-02-12,1330,Carla Mendes,SSD 1TB,Hardware,496.7,3,SUDESTE,Camila,Cartão,1490.1
+2026-03-05,1331,Pedro Henrique,Processador Ryzen,Hardware,1833.77,2,SUDESTE,Bruno,Cartão,3667.54
+2026-01-02,1332,Leonardo Santos,SSD 1TB,Hardware,502.55,5,NORDESTE,Lucas,Cartão,2512.75
+2026-04-21,1333,Gabriel Alves,Notebook Acer,Eletrônicos,3430.73,3,NORTE,Camila,PIX,10292.19
+2026-04-12,1334,Patricia Gomes,Headset,Áudio,268.32,4,NORDESTE,Lucas,Cartão,1073.28
+2026-04-11,1335,Gabriel Alves,Headset,Áudio,258.38,5,CENTRO-OESTE,Bruno,Boleto,1291.9
+2026-05-21,1336,Gabriel Alves,Notebook Dell,Eletrônicos,4907.7,4,NORTE,Camila,Boleto,19630.8
+2026-01-18,1337,Juliana Castro,SSD 1TB,Hardware,537.99,2,SUL,Camila,Boleto,1075.98
+2026-02-09,1338,Pedro Henrique,SSD 1TB,Hardware,550.06,1,CENTRO-OESTE,Lucas,Boleto,550.06
+2026-04-13,1339,Marina Souza,AirPods,Áudio,1401.85,4,NORDESTE,Ana,PIX,5607.4
+2026-03-05,1340,Marina Souza,Headset,Áudio,261.31,5,CENTRO-OESTE,Lucas,Cartão,1306.55
+2026-04-21,1341,Patricia Gomes,Mouse Gamer,Periféricos,135.32,3,CENTRO-OESTE,Bruno,Cartão,405.96
+2026-04-06,1342,Rafael Costa,SSD 1TB,Hardware,516.16,5,NORDESTE,Ana,Cartão,2580.7999999999997
+2026-01-27,1343,Fernanda Lima,Cadeira Gamer,Móveis,1769.75,1,SUL,Camila,Cartão,1769.75
+2026-03-29,1344,Carla Mendes,Processador Ryzen,Hardware,1902.34,5,NORDESTE,Lucas,PIX,9511.699999999999
+2026-04-23,1345,Marina Souza,Processador Ryzen,Hardware,1734.81,3,SUDESTE,Ana,Cartão,5204.43
+2026-06-15,1346,Patricia Gomes,Mouse Gamer,Periféricos,155.31,2,CENTRO-OESTE,Bruno,Boleto,310.62
+2026-02-10,1347,Patricia Gomes,Headset,Áudio,283.35,4,NORTE,Bruno,PIX,1133.4
+2026-06-13,1348,Gabriel Alves,SSD 1TB,Hardware,509.14,5,NORTE,Lucas,Cartão,2545.7
+2026-01-02,1349,Fernanda Lima,Monitor 24,Eletrônicos,1129.39,1,CENTRO-OESTE,Bruno,Cartão,1129.39
+2026-03-25,1350,Carla Mendes,Monitor 24,Eletrônicos,1189.81,3,CENTRO-OESTE,Camila,Boleto,3569.43
+2026-04-10,1351,Vanessa Melo,Notebook Acer,Eletrônicos,3620.48,1,NORDESTE,Lucas,Boleto,3620.48
+2026-02-14,1352,João Pedro,Cadeira Gamer,Móveis,1950.73,5,SUL,Camila,PIX,9753.65
+2026-03-03,1353,Rafael Costa,Cadeira Gamer,Móveis,1662.1,3,CENTRO-OESTE,Lucas,Cartão,4986.299999999999
+2026-06-02,1354,Amanda Rocha,Teclado Mecânico,Periféricos,324.79,4,NORTE,Bruno,Boleto,1299.16
+2026-02-12,1355,Thiago Ribeiro,Processador Ryzen,Hardware,1723.98,2,NORTE,Ana,Cartão,3447.96
+2026-01-03,1356,Carla Mendes,Processador Ryzen,Hardware,1669.15,4,NORTE,Lucas,Cartão,6676.6
+2026-04-24,1357,Carlos Silva,Processador Ryzen,Hardware,1680.21,5,SUL,Camila,PIX,8401.05
+2026-03-12,1358,Pedro Henrique,Monitor 24,Eletrônicos,1209.03,2,CENTRO-OESTE,Lucas,Boleto,2418.06
+2026-05-11,1359,Vanessa Melo,Mouse Gamer,Periféricos,152.18,3,CENTRO-OESTE,Ana,Boleto,456.54
+2026-04-23,1360,Fernanda Lima,AirPods,Áudio,1321.19,4,SUL,Camila,PIX,5284.76
+2026-04-26,1361,Pedro Henrique,Cadeira Gamer,Móveis,1745.49,1,SUDESTE,Bruno,PIX,1745.49
+2026-05-31,1362,Beatriz Oliveira,Headset,Áudio,300.22,5,SUL,Bruno,PIX,1501.1000000000001
+2026-02-22,1363,Lucas Martins,Notebook Dell,Eletrônicos,4563.07,5,CENTRO-OESTE,Bruno,Cartão,22815.35
+2026-06-30,1364,Fernanda Lima,Cadeira Gamer,Móveis,1724.16,3,SUL,Lucas,PIX,5172.4800000000005
+2026-03-12,1365,Patricia Gomes,Teclado Mecânico,Periféricos,332.89,2,SUL,Camila,PIX,665.78
+2026-06-23,1366,Lucas Martins,SSD 1TB,Hardware,518.9,5,NORTE,Lucas,Cartão,2594.5
+2026-01-20,1367,Vanessa Melo,Mouse Gamer,Periféricos,147.09,3,NORTE,Lucas,Cartão,441.27
+2026-05-29,1368,Pedro Henrique,Notebook Dell,Eletrônicos,4832.02,1,NORDESTE,Ana,Boleto,4832.02
+2026-04-12,1369,Carla Mendes,Monitor 24,Eletrônicos,1312.35,2,NORDESTE,Camila,Cartão,2624.7
+2026-03-28,1370,Carla Mendes,AirPods,Áudio,1421.82,5,NORDESTE,Ana,PIX,7109.099999999999
+2026-01-26,1371,Pedro Henrique,Processador Ryzen,Hardware,1625.86,2,NORTE,Ana,Cartão,3251.72
+2026-02-21,1372,Amanda Rocha,Teclado Mecânico,Periféricos,344.46,3,NORDESTE,Ana,Boleto,1033.3799999999999
+2026-04-03,1373,Marina Souza,Cadeira Gamer,Móveis,1649.67,2,NORTE,Camila,Boleto,3299.34
+2026-06-29,1374,Fernanda Lima,Monitor 24,Eletrônicos,1183.02,1,SUDESTE,Bruno,Cartão,1183.02
+2026-01-20,1375,Pedro Henrique,Teclado Mecânico,Periféricos,326.0,5,SUDESTE,Ana,Boleto,1630.0
+2026-03-29,1376,Rafael Costa,Mouse Gamer,Periféricos,164.64,4,NORTE,Ana,PIX,658.56
+2026-04-09,1377,Fernanda Lima,Mouse Gamer,Periféricos,156.92,1,NORDESTE,Camila,Cartão,156.92
+2026-02-05,1378,Rafael Costa,SSD 1TB,Hardware,548.44,2,SUDESTE,Ana,Boleto,1096.88
+2026-06-16,1379,Rafael Costa,Teclado Mecânico,Periféricos,316.17,2,NORTE,Lucas,PIX,632.34
+2026-01-23,1380,Leonardo Santos,Mouse Gamer,Periféricos,139.2,1,NORDESTE,Lucas,Cartão,139.2
+2026-02-05,1381,Patricia Gomes,Monitor 24,Eletrônicos,1146.47,1,CENTRO-OESTE,Camila,Boleto,1146.47
+2026-01-07,1382,Gabriel Alves,Cadeira Gamer,Móveis,1693.96,5,NORTE,Camila,Boleto,8469.8
+2026-01-14,1383,Patricia Gomes,Monitor 24,Eletrônicos,1198.77,1,NORTE,Ana,Boleto,1198.77
+2026-01-04,1384,Leonardo Santos,Headset,Áudio,304.3,2,CENTRO-OESTE,Lucas,Cartão,608.6
+2026-05-20,1385,Carlos Silva,Teclado Mecânico,Periféricos,336.81,1,CENTRO-OESTE,Ana,PIX,336.81
+2026-03-09,1386,Leonardo Santos,Monitor 24,Eletrônicos,1089.56,1,CENTRO-OESTE,Camila,Boleto,1089.56
+2026-05-09,1387,João Pedro,SSD 1TB,Hardware,512.05,4,CENTRO-OESTE,Bruno,Cartão,2048.2
+2026-01-22,1388,Rafael Costa,Cadeira Gamer,Móveis,1648.45,2,CENTRO-OESTE,Camila,Cartão,3296.9
+2026-05-31,1389,Patricia Gomes,Mouse Gamer,Periféricos,144.31,4,SUDESTE,Bruno,PIX,577.24
+2026-04-22,1390,Marina Souza,Mouse Gamer,Periféricos,148.6,5,NORDESTE,Bruno,PIX,743.0
+2026-01-04,1391,Carla Mendes,Teclado Mecânico,Periféricos,332.9,2,NORDESTE,Camila,PIX,665.8
+2026-04-06,1392,Fernanda Lima,Teclado Mecânico,Periféricos,335.99,3,SUDESTE,Camila,Cartão,1007.97
+2026-03-11,1393,João Pedro,AirPods,Áudio,1277.88,5,NORTE,Lucas,Boleto,6389.400000000001
+2026-04-03,1394,Amanda Rocha,Notebook Dell,Eletrônicos,4499.65,5,NORDESTE,Bruno,Cartão,22498.25
+2026-01-27,1395,Patricia Gomes,Notebook Acer,Eletrônicos,3828.85,1,CENTRO-OESTE,Ana,PIX,3828.85
+2026-01-04,1396,Leonardo Santos,Monitor 24,Eletrônicos,1091.04,3,SUL,Bruno,PIX,3273.12
+2026-05-22,1397,Beatriz Oliveira,SSD 1TB,Hardware,491.35,2,NORDESTE,Camila,PIX,982.7
+2026-05-27,1398,Amanda Rocha,Headset,Áudio,258.69,1,SUL,Ana,Cartão,258.69
+2026-01-18,1399,Thiago Ribeiro,Processador Ryzen,Hardware,1931.77,3,SUDESTE,Lucas,PIX,5795.3099999999995
+2026-04-05,1400,Patricia Gomes,Monitor 24,Eletrônicos,1149.98,3,NORTE,Camila,Boleto,3449.94
+2026-05-07,1401,Patricia Gomes,Monitor 24,Eletrônicos,1255.79,5,SUL,Ana,Cartão,6278.95
+2026-01-07,1402,Thiago Ribeiro,Monitor 24,Eletrônicos,1209.97,1,SUDESTE,Lucas,Boleto,1209.97
+2026-03-20,1403,Beatriz Oliveira,Mouse Gamer,Periféricos,141.16,2,NORTE,Ana,PIX,282.32
+2026-03-13,1404,Beatriz Oliveira,Mouse Gamer,Periféricos,136.32,2,NORDESTE,Lucas,Boleto,272.64
+2026-01-22,1405,Leonardo Santos,Notebook Acer,Eletrônicos,3400.73,2,SUDESTE,Ana,Cartão,6801.46
+2026-06-19,1406,Thiago Ribeiro,Teclado Mecânico,Periféricos,303.15,3,NORTE,Camila,Cartão,909.4499999999999
+2026-04-26,1407,Rafael Costa,Cadeira Gamer,Móveis,1704.1,2,CENTRO-OESTE,Ana,PIX,3408.2
+2026-01-28,1408,Beatriz Oliveira,Teclado Mecânico,Periféricos,316.77,3,SUDESTE,Camila,PIX,950.31
+2026-04-26,1409,João Pedro,Cadeira Gamer,Móveis,1786.8,1,SUL,Camila,Boleto,1786.8
+2026-06-28,1410,Rafael Costa,Notebook Acer,Eletrônicos,3359.84,3,SUDESTE,Bruno,Cartão,10079.52
+2026-04-12,1411,Lucas Martins,AirPods,Áudio,1273.71,3,SUL,Ana,Cartão,3821.13
+2026-04-26,1412,Fernanda Lima,AirPods,Áudio,1469.46,2,NORTE,Ana,PIX,2938.92
+2026-02-01,1413,Rafael Costa,Notebook Dell,Eletrônicos,4105.5,2,SUL,Lucas,Cartão,8211.0
+2026-06-25,1414,João Pedro,Mouse Gamer,Periféricos,152.47,3,SUDESTE,Ana,PIX,457.40999999999997
+2026-06-15,1415,Thiago Ribeiro,Processador Ryzen,Hardware,1911.35,1,SUDESTE,Ana,Cartão,1911.35
+2026-01-13,1416,Leonardo Santos,Teclado Mecânico,Periféricos,347.14,4,NORTE,Ana,Cartão,1388.56
+2026-06-24,1417,Amanda Rocha,SSD 1TB,Hardware,485.97,2,NORDESTE,Camila,Cartão,971.94
+2026-02-08,1418,Patricia Gomes,Notebook Dell,Eletrônicos,4602.7,5,NORDESTE,Lucas,Cartão,23013.5
+2026-05-21,1419,Leonardo Santos,Processador Ryzen,Hardware,1641.95,3,SUL,Lucas,PIX,4925.85
+2026-06-14,1420,Carlos Silva,AirPods,Áudio,1329.76,5,NORTE,Camila,Cartão,6648.8
+2026-05-20,1421,Thiago Ribeiro,Processador Ryzen,Hardware,1743.85,5,NORTE,Camila,PIX,8719.25
+2026-01-07,1422,Lucas Martins,Headset,Áudio,285.44,1,SUDESTE,Lucas,Boleto,285.44
+2026-04-02,1423,Fernanda Lima,Notebook Acer,Eletrônicos,4069.71,2,SUL,Bruno,Cartão,8139.42
+2026-05-17,1424,Leonardo Santos,Notebook Dell,Eletrônicos,4737.64,2,NORDESTE,Bruno,PIX,9475.28
+2026-03-02,1425,Carlos Silva,Notebook Acer,Eletrônicos,3565.32,3,NORDESTE,Bruno,Boleto,10695.960000000001
+2026-02-18,1426,Carla Mendes,Processador Ryzen,Hardware,1815.16,2,SUDESTE,Ana,PIX,3630.32
+2026-03-01,1427,Carla Mendes,Notebook Acer,Eletrônicos,3491.92,5,SUDESTE,Camila,Boleto,17459.6
+2026-02-21,1428,Thiago Ribeiro,Teclado Mecânico,Periféricos,309.81,2,SUDESTE,Ana,PIX,619.62
+2026-05-31,1429,Vanessa Melo,Teclado Mecânico,Periféricos,337.56,5,SUDESTE,Camila,Boleto,1687.8
+2026-06-19,1430,Juliana Castro,SSD 1TB,Hardware,528.95,3,NORDESTE,Bruno,PIX,1586.8500000000001
+2026-04-22,1431,Vanessa Melo,Processador Ryzen,Hardware,1853.7,2,SUL,Bruno,Cartão,3707.4
+2026-03-20,1432,Leonardo Santos,Cadeira Gamer,Móveis,1665.85,1,CENTRO-OESTE,Ana,PIX,1665.85
+2026-06-04,1433,Patricia Gomes,Headset,Áudio,303.58,5,CENTRO-OESTE,Ana,Cartão,1517.8999999999999
+2026-02-06,1434,Vanessa Melo,Headset,Áudio,293.74,2,NORDESTE,Bruno,Boleto,587.48
+2026-01-23,1435,Gabriel Alves,Headset,Áudio,277.01,3,SUL,Ana,Cartão,831.03
+2026-03-07,1436,Leonardo Santos,Mouse Gamer,Periféricos,156.61,1,NORTE,Lucas,PIX,156.61
+2026-04-16,1437,Leonardo Santos,Processador Ryzen,Hardware,1937.44,3,SUDESTE,Lucas,Boleto,5812.32
+2026-06-16,1438,Marina Souza,Monitor 24,Eletrônicos,1119.04,1,NORDESTE,Ana,Cartão,1119.04
+2026-03-08,1439,Leonardo Santos,Mouse Gamer,Periféricos,137.23,2,SUL,Ana,Boleto,274.46
+2026-01-24,1440,Carla Mendes,Headset,Áudio,285.27,5,SUDESTE,Lucas,Boleto,1426.35
+2026-02-12,1441,Marina Souza,Notebook Acer,Eletrônicos,3988.42,2,SUDESTE,Camila,PIX,7976.84
+2026-02-18,1442,Lucas Martins,SSD 1TB,Hardware,540.51,5,NORDESTE,Camila,PIX,2702.55
+2026-01-25,1443,Carla Mendes,Notebook Dell,Eletrônicos,4403.61,5,SUL,Ana,Cartão,22018.05
+2026-01-01,1444,Carla Mendes,SSD 1TB,Hardware,477.11,5,SUL,Ana,PIX,2385.55
+2026-02-22,1445,Carla Mendes,Teclado Mecânico,Periféricos,328.84,1,SUDESTE,Camila,Cartão,328.84
+2026-05-01,1446,João Pedro,Processador Ryzen,Hardware,1942.16,3,CENTRO-OESTE,Lucas,PIX,5826.4800000000005
+2026-04-05,1447,Marina Souza,SSD 1TB,Hardware,506.42,4,NORDESTE,Lucas,Cartão,2025.68
+2026-03-09,1448,Marina Souza,Monitor 24,Eletrônicos,1280.9,5,SUL,Ana,PIX,6404.5
+2026-06-21,1449,Patricia Gomes,Headset,Áudio,297.26,4,CENTRO-OESTE,Ana,Cartão,1189.04
+2026-05-14,1450,Patricia Gomes,SSD 1TB,Hardware,568.43,4,NORTE,Camila,PIX,2273.72
+2026-04-12,1451,Rafael Costa,Notebook Dell,Eletrônicos,4501.89,5,SUDESTE,Lucas,PIX,22509.45
+2026-02-12,1452,Marina Souza,Monitor 24,Eletrônicos,1274.03,2,NORTE,Ana,Boleto,2548.06
+2026-04-22,1453,Lucas Martins,Monitor 24,Eletrônicos,1319.34,2,NORDESTE,Ana,PIX,2638.68
+2026-04-10,1454,Lucas Martins,AirPods,Áudio,1371.26,3,CENTRO-OESTE,Lucas,PIX,4113.78
+2026-06-29,1455,Fernanda Lima,Notebook Acer,Eletrônicos,3764.81,4,NORTE,Bruno,PIX,15059.24
+2026-05-26,1456,Fernanda Lima,Notebook Acer,Eletrônicos,3761.18,1,CENTRO-OESTE,Ana,Cartão,3761.18
+2026-05-18,1457,Leonardo Santos,Headset,Áudio,301.16,3,NORTE,Lucas,PIX,903.48
+2026-02-14,1458,Leonardo Santos,Cadeira Gamer,Móveis,1765.07,5,SUDESTE,Lucas,Cartão,8825.35
+2026-06-26,1459,Lucas Martins,Monitor 24,Eletrônicos,1091.83,4,NORDESTE,Ana,Cartão,4367.32
+2026-03-19,1460,Fernanda Lima,Cadeira Gamer,Móveis,1720.92,4,SUL,Bruno,Cartão,6883.68
+2026-04-24,1461,João Pedro,Headset,Áudio,267.09,4,SUL,Lucas,PIX,1068.36
+2026-04-15,1462,Marina Souza,Processador Ryzen,Hardware,1893.42,3,CENTRO-OESTE,Bruno,PIX,5680.26
+2026-03-21,1463,Carlos Silva,AirPods,Áudio,1372.95,5,SUL,Bruno,PIX,6864.75
+2026-01-15,1464,Vanessa Melo,Monitor 24,Eletrônicos,1087.94,1,SUL,Camila,Cartão,1087.94
+2026-04-29,1465,Carlos Silva,AirPods,Áudio,1371.14,1,SUL,Camila,Cartão,1371.14
+2026-06-02,1466,Vanessa Melo,Processador Ryzen,Hardware,1683.93,4,NORDESTE,Bruno,Cartão,6735.72
+2026-06-26,1467,Marina Souza,Mouse Gamer,Periféricos,143.55,4,SUL,Bruno,PIX,574.2
+2026-06-15,1468,Beatriz Oliveira,Monitor 24,Eletrônicos,1242.65,3,CENTRO-OESTE,Ana,Boleto,3727.9500000000003
+2026-01-03,1469,Carlos Silva,Processador Ryzen,Hardware,1948.15,2,SUL,Camila,Boleto,3896.3
+2026-03-20,1470,Vanessa Melo,Cadeira Gamer,Móveis,1772.57,4,NORTE,Camila,PIX,7090.28
+2026-04-30,1471,Leonardo Santos,Cadeira Gamer,Móveis,1863.79,5,CENTRO-OESTE,Ana,PIX,9318.95
+2026-05-11,1472,Juliana Castro,Headset,Áudio,283.44,5,NORDESTE,Ana,Cartão,1417.2
+2026-01-17,1473,Lucas Martins,Headset,Áudio,307.35,3,NORDESTE,Camila,PIX,922.0500000000001
+2026-02-08,1474,Leonardo Santos,AirPods,Áudio,1474.33,1,NORDESTE,Bruno,Boleto,1474.33
+2026-01-07,1475,Beatriz Oliveira,Processador Ryzen,Hardware,1979.09,3,NORTE,Lucas,Boleto,5937.2699999999995
+2026-01-10,1476,Gabriel Alves,Notebook Acer,Eletrônicos,3853.97,5,NORDESTE,Bruno,Boleto,19269.85
+2026-05-17,1477,Juliana Castro,Processador Ryzen,Hardware,1946.35,3,SUL,Bruno,Cartão,5839.049999999999
+2026-01-25,1478,Amanda Rocha,Processador Ryzen,Hardware,1666.06,3,NORDESTE,Ana,PIX,4998.18
+2026-04-01,1479,Beatriz Oliveira,Monitor 24,Eletrônicos,1258.61,3,NORDESTE,Camila,Cartão,3775.83
+2026-05-30,1480,Carla Mendes,Cadeira Gamer,Móveis,1786.95,1,SUDESTE,Ana,Cartão,1786.95
+2026-02-19,1481,Juliana Castro,AirPods,Áudio,1293.55,4,NORTE,Ana,PIX,5174.2
+2026-02-05,1482,Pedro Henrique,Monitor 24,Eletrônicos,1162.24,5,SUL,Camila,Boleto,5811.2
+2026-02-16,1483,Thiago Ribeiro,Mouse Gamer,Periféricos,149.63,2,SUDESTE,Ana,Cartão,299.26
+2026-03-12,1484,Amanda Rocha,Monitor 24,Eletrônicos,1262.69,2,NORTE,Ana,PIX,2525.38
+2026-06-07,1485,Beatriz Oliveira,SSD 1TB,Hardware,533.88,4,NORTE,Lucas,PIX,2135.52
+2026-01-10,1486,Carlos Silva,AirPods,Áudio,1315.84,3,NORDESTE,Bruno,PIX,3947.5199999999995
+2026-06-23,1487,Patricia Gomes,Notebook Dell,Eletrônicos,4614.02,2,NORDESTE,Camila,PIX,9228.04
+2026-01-27,1488,Amanda Rocha,SSD 1TB,Hardware,520.35,3,SUDESTE,Ana,Cartão,1561.0500000000002
+2026-03-16,1489,Thiago Ribeiro,Processador Ryzen,Hardware,1882.02,5,NORTE,Bruno,Cartão,9410.1
+2026-05-06,1490,Leonardo Santos,Headset,Áudio,294.01,2,SUDESTE,Bruno,PIX,588.02
+2026-02-03,1491,Amanda Rocha,Monitor 24,Eletrônicos,1256.18,5,SUDESTE,Camila,Boleto,6280.900000000001
+2026-06-16,1492,Marina Souza,Notebook Dell,Eletrônicos,4387.67,3,CENTRO-OESTE,Ana,Boleto,13163.01
+2026-01-28,1493,Beatriz Oliveira,Notebook Dell,Eletrônicos,4093.41,1,NORTE,Lucas,PIX,4093.41
+2026-05-21,1494,Gabriel Alves,Cadeira Gamer,Móveis,1790.78,2,SUDESTE,Camila,Cartão,3581.56
+2026-06-19,1495,Rafael Costa,Mouse Gamer,Periféricos,154.87,3,NORTE,Ana,Boleto,464.61
+2026-06-08,1496,Carla Mendes,Mouse Gamer,Periféricos,143.48,1,SUL,Bruno,Cartão,143.48
+2026-05-14,1497,Juliana Castro,Monitor 24,Eletrônicos,1165.9,4,SUL,Ana,Boleto,4663.6
+2026-05-08,1498,Thiago Ribeiro,Monitor 24,Eletrônicos,1245.17,4,SUL,Ana,PIX,4980.68
+2026-06-21,1499,Carla Mendes,Mouse Gamer,Periféricos,162.21,5,SUL,Ana,Boleto,811.0500000000001
+2026-01-20,1500,Pedro Henrique,Mouse Gamer,Periféricos,162.14,2,NORDESTE,Camila,Cartão,324.28
+2026-01-13,1501,Juliana Castro,Mouse Gamer,Periféricos,159.4,1,NORDESTE,Camila,Cartão,159.4
+2026-01-30,1502,Carlos Silva,Mouse Gamer,Periféricos,160.54,1,SUL,Bruno,Cartão,160.54
+2026-04-02,1503,João Pedro,Processador Ryzen,Hardware,1963.83,3,NORDESTE,Camila,PIX,5891.49
+2026-01-30,1504,Lucas Martins,SSD 1TB,Hardware,509.63,4,NORTE,Lucas,Cartão,2038.52
+2026-06-16,1505,Amanda Rocha,Teclado Mecânico,Periféricos,295.24,1,SUDESTE,Lucas,Boleto,295.24
+2026-05-04,1506,Leonardo Santos,Notebook Acer,Eletrônicos,3832.01,2,NORDESTE,Ana,Boleto,7664.02
+2026-02-03,1507,Beatriz Oliveira,Processador Ryzen,Hardware,1951.34,1,NORTE,Ana,PIX,1951.34
+2026-03-08,1508,Patricia Gomes,Headset,Áudio,252.69,5,NORDESTE,Ana,Cartão,1263.45
+2026-06-19,1509,Rafael Costa,Monitor 24,Eletrônicos,1195.66,4,CENTRO-OESTE,Ana,PIX,4782.64
+2026-06-14,1510,Carla Mendes,Teclado Mecânico,Periféricos,320.36,4,SUL,Ana,Cartão,1281.44
+2026-03-24,1511,Marina Souza,Monitor 24,Eletrônicos,1159.41,3,CENTRO-OESTE,Bruno,Boleto,3478.2300000000005
+2026-06-14,1512,João Pedro,SSD 1TB,Hardware,509.94,2,NORTE,Lucas,Boleto,1019.88
+2026-04-25,1513,Thiago Ribeiro,Mouse Gamer,Periféricos,160.7,4,SUDESTE,Lucas,Boleto,642.8
+2026-06-17,1514,Marina Souza,Notebook Dell,Eletrônicos,4142.38,4,CENTRO-OESTE,Ana,PIX,16569.52
+2026-06-04,1515,Gabriel Alves,Notebook Acer,Eletrônicos,3801.78,5,NORTE,Camila,Cartão,19008.9
+2026-01-14,1516,Carla Mendes,Monitor 24,Eletrônicos,1282.64,3,NORDESTE,Lucas,PIX,3847.92
+2026-01-25,1517,Juliana Castro,Monitor 24,Eletrônicos,1080.53,3,CENTRO-OESTE,Camila,Boleto,3241.59
+2026-01-28,1518,Rafael Costa,Notebook Dell,Eletrônicos,4857.19,4,NORTE,Ana,Cartão,19428.76
+2026-06-06,1519,Gabriel Alves,Monitor 24,Eletrônicos,1125.01,4,NORTE,Bruno,Boleto,4500.04
+2026-03-28,1520,Fernanda Lima,Mouse Gamer,Periféricos,157.71,1,NORTE,Lucas,Boleto,157.71
+2026-05-31,1521,Carlos Silva,AirPods,Áudio,1297.7,4,CENTRO-OESTE,Ana,Boleto,5190.8
+2026-04-21,1522,Amanda Rocha,Notebook Acer,Eletrônicos,3687.37,5,CENTRO-OESTE,Bruno,Boleto,18436.85
+2026-02-02,1523,Thiago Ribeiro,Mouse Gamer,Periféricos,146.62,5,CENTRO-OESTE,Lucas,Cartão,733.1
+2026-06-05,1524,Juliana Castro,Monitor 24,Eletrônicos,1145.66,3,NORTE,Bruno,PIX,3436.9800000000005
+2026-04-16,1525,Juliana Castro,Notebook Acer,Eletrônicos,3848.01,5,CENTRO-OESTE,Camila,Boleto,19240.050000000003
+2026-05-22,1526,Juliana Castro,Monitor 24,Eletrônicos,1128.21,5,NORDESTE,Bruno,Boleto,5641.05
+2026-06-16,1527,Fernanda Lima,Teclado Mecânico,Periféricos,320.25,3,NORDESTE,Lucas,Boleto,960.75
+2026-05-27,1528,Juliana Castro,SSD 1TB,Hardware,538.12,5,NORTE,Ana,Boleto,2690.6
+2026-01-28,1529,Marina Souza,Notebook Dell,Eletrônicos,4392.78,1,SUL,Camila,PIX,4392.78
+2026-03-15,1530,Juliana Castro,Cadeira Gamer,Móveis,1672.71,1,SUL,Ana,Cartão,1672.71
+2026-04-26,1531,Patricia Gomes,Mouse Gamer,Periféricos,153.48,5,CENTRO-OESTE,Lucas,PIX,767.4
+2026-05-11,1532,Leonardo Santos,Cadeira Gamer,Móveis,1869.46,1,NORTE,Lucas,Boleto,1869.46
+2026-03-22,1533,Gabriel Alves,AirPods,Áudio,1275.06,3,CENTRO-OESTE,Lucas,PIX,3825.18
+2026-06-12,1534,Gabriel Alves,Headset,Áudio,294.29,5,SUL,Camila,Cartão,1471.45
+2026-02-15,1535,Fernanda Lima,Mouse Gamer,Periféricos,140.61,2,NORTE,Ana,Cartão,281.22
+2026-03-13,1536,Lucas Martins,AirPods,Áudio,1333.99,2,SUDESTE,Camila,Cartão,2667.98
+2026-02-09,1537,Marina Souza,Notebook Dell,Eletrônicos,4188.33,3,CENTRO-OESTE,Camila,Cartão,12564.99
+2026-05-27,1538,Patricia Gomes,AirPods,Áudio,1360.26,3,SUL,Ana,Boleto,4080.7799999999997
+2026-02-10,1539,João Pedro,SSD 1TB,Hardware,524.48,4,NORDESTE,Bruno,PIX,2097.92
+2026-06-19,1540,Gabriel Alves,Headset,Áudio,270.54,3,CENTRO-OESTE,Lucas,Boleto,811.6200000000001
+2026-06-16,1541,Pedro Henrique,Notebook Dell,Eletrônicos,4153.25,3,SUL,Bruno,PIX,12459.75
+2026-06-24,1542,Leonardo Santos,Headset,Áudio,273.36,1,NORDESTE,Camila,PIX,273.36
+2026-05-13,1543,Pedro Henrique,Headset,Áudio,280.8,5,NORTE,Ana,Cartão,1404.0
+2026-06-16,1544,Fernanda Lima,Monitor 24,Eletrônicos,1156.88,1,SUL,Ana,Boleto,1156.88
+2026-01-17,1545,Beatriz Oliveira,Monitor 24,Eletrônicos,1240.88,2,SUDESTE,Bruno,Boleto,2481.76
+2026-06-29,1546,Rafael Costa,SSD 1TB,Hardware,535.24,1,SUDESTE,Lucas,Boleto,535.24
+2026-03-26,1547,Amanda Rocha,Notebook Dell,Eletrônicos,4128.77,1,NORDESTE,Ana,Boleto,4128.77
+2026-02-28,1548,Leonardo Santos,Cadeira Gamer,Móveis,1766.75,4,NORTE,Camila,PIX,7067.0
+2026-04-10,1549,João Pedro,Mouse Gamer,Periféricos,151.05,5,CENTRO-OESTE,Ana,Boleto,755.25
+2026-01-19,1550,Juliana Castro,Headset,Áudio,303.97,1,NORDESTE,Ana,Cartão,303.97
+2026-04-23,1551,Carla Mendes,SSD 1TB,Hardware,509.09,1,SUL,Bruno,PIX,509.09
+2026-04-11,1552,Juliana Castro,AirPods,Áudio,1342.59,2,NORDESTE,Ana,Boleto,2685.18
+2026-05-23,1553,Leonardo Santos,Teclado Mecânico,Periféricos,295.89,1,CENTRO-OESTE,Ana,Cartão,295.89
+2026-02-23,1554,Rafael Costa,Headset,Áudio,263.86,5,SUL,Bruno,PIX,1319.3000000000002
+2026-06-07,1555,Marina Souza,Cadeira Gamer,Móveis,1689.96,2,CENTRO-OESTE,Lucas,Boleto,3379.92
+2026-05-21,1556,Lucas Martins,Mouse Gamer,Periféricos,143.72,1,SUDESTE,Bruno,Boleto,143.72
+2026-05-29,1557,Rafael Costa,Processador Ryzen,Hardware,1962.55,3,SUL,Ana,Cartão,5887.65
+2026-06-08,1558,Carla Mendes,Mouse Gamer,Periféricos,162.0,3,NORTE,Camila,Boleto,486.0
+2026-06-18,1559,Vanessa Melo,Cadeira Gamer,Móveis,1869.64,2,NORDESTE,Lucas,PIX,3739.28
+2026-01-02,1560,Beatriz Oliveira,Headset,Áudio,265.79,2,NORDESTE,Camila,PIX,531.58
+2026-06-23,1561,Pedro Henrique,Headset,Áudio,301.16,4,NORDESTE,Camila,Cartão,1204.64
+2026-05-22,1562,João Pedro,Mouse Gamer,Periféricos,140.27,5,NORDESTE,Bruno,Boleto,701.35
+2026-02-20,1563,João Pedro,Cadeira Gamer,Móveis,1884.08,1,SUDESTE,Ana,Boleto,1884.08
+2026-05-29,1564,Marina Souza,SSD 1TB,Hardware,548.0,2,CENTRO-OESTE,Camila,Boleto,1096.0
+2026-05-19,1565,Vanessa Melo,Processador Ryzen,Hardware,1855.41,2,NORTE,Bruno,Boleto,3710.82
+2026-03-16,1566,João Pedro,Teclado Mecânico,Periféricos,317.74,5,NORTE,Camila,Boleto,1588.7
+2026-01-03,1567,Amanda Rocha,Monitor 24,Eletrônicos,1283.52,5,CENTRO-OESTE,Bruno,Cartão,6417.6
+2026-02-10,1568,Rafael Costa,Teclado Mecânico,Periféricos,324.25,5,NORTE,Camila,PIX,1621.25
+2026-02-26,1569,Vanessa Melo,Processador Ryzen,Hardware,1703.43,3,SUL,Ana,Boleto,5110.29
+2026-02-22,1570,Leonardo Santos,AirPods,Áudio,1514.16,3,NORTE,Lucas,PIX,4542.4800000000005
+2026-01-11,1571,Lucas Martins,Headset,Áudio,257.78,5,NORDESTE,Bruno,Cartão,1288.8999999999999
+2026-06-17,1572,Lucas Martins,SSD 1TB,Hardware,505.99,1,NORTE,Bruno,Boleto,505.99
+2026-04-14,1573,Carla Mendes,Headset,Áudio,297.77,3,NORTE,Ana,Boleto,893.31
+2026-02-05,1574,Lucas Martins,Processador Ryzen,Hardware,1679.62,1,SUL,Bruno,PIX,1679.62
+2026-02-10,1575,Patricia Gomes,Headset,Áudio,285.71,1,NORTE,Camila,Boleto,285.71
+2026-01-30,1576,Gabriel Alves,Processador Ryzen,Hardware,1863.08,4,CENTRO-OESTE,Bruno,Boleto,7452.32
+2026-04-16,1577,Amanda Rocha,Notebook Dell,Eletrônicos,4269.3,2,SUL,Ana,Boleto,8538.6
+2026-02-07,1578,Leonardo Santos,Notebook Dell,Eletrônicos,4199.71,2,CENTRO-OESTE,Ana,Boleto,8399.42
+2026-06-19,1579,Pedro Henrique,Cadeira Gamer,Móveis,1961.01,2,CENTRO-OESTE,Lucas,Cartão,3922.02
+2026-02-13,1580,Rafael Costa,Monitor 24,Eletrônicos,1279.29,5,CENTRO-OESTE,Bruno,Boleto,6396.45
+2026-06-18,1581,Pedro Henrique,AirPods,Áudio,1334.07,3,CENTRO-OESTE,Ana,PIX,4002.21
+2026-04-07,1582,Gabriel Alves,SSD 1TB,Hardware,481.75,1,CENTRO-OESTE,Lucas,PIX,481.75
+2026-06-05,1583,Marina Souza,Mouse Gamer,Periféricos,140.32,5,CENTRO-OESTE,Ana,PIX,701.5999999999999
+2026-05-04,1584,Carlos Silva,Teclado Mecânico,Periféricos,345.73,5,NORTE,Lucas,Cartão,1728.65
+2026-01-12,1585,Leonardo Santos,AirPods,Áudio,1380.11,4,NORDESTE,Ana,Cartão,5520.44
+2026-02-04,1586,João Pedro,Cadeira Gamer,Móveis,1791.77,2,NORDESTE,Lucas,Cartão,3583.54
+2026-02-18,1587,Fernanda Lima,Notebook Dell,Eletrônicos,4688.23,1,CENTRO-OESTE,Ana,Cartão,4688.23
+2026-06-17,1588,Beatriz Oliveira,Monitor 24,Eletrônicos,1245.06,3,NORDESTE,Ana,PIX,3735.18
+2026-04-20,1589,Beatriz Oliveira,Notebook Acer,Eletrônicos,3517.69,5,CENTRO-OESTE,Camila,Boleto,17588.45
+2026-03-12,1590,Carla Mendes,SSD 1TB,Hardware,546.52,4,SUL,Camila,Boleto,2186.08
+2026-05-23,1591,Vanessa Melo,Processador Ryzen,Hardware,1711.36,3,NORTE,Bruno,Boleto,5134.08
+2026-01-31,1592,Fernanda Lima,Monitor 24,Eletrônicos,1187.18,2,SUL,Lucas,Cartão,2374.36
+2026-05-21,1593,Amanda Rocha,Notebook Acer,Eletrônicos,3845.82,1,NORTE,Ana,PIX,3845.82
+2026-02-07,1594,João Pedro,Processador Ryzen,Hardware,1953.31,4,SUDESTE,Camila,PIX,7813.24
+2026-04-05,1595,Leonardo Santos,Mouse Gamer,Periféricos,153.27,4,CENTRO-OESTE,Camila,Boleto,613.08
+2026-06-02,1596,Carla Mendes,Notebook Dell,Eletrônicos,4901.14,2,NORTE,Ana,PIX,9802.28
+2026-06-18,1597,Patricia Gomes,AirPods,Áudio,1340.08,1,CENTRO-OESTE,Bruno,Boleto,1340.08
+2026-01-10,1598,Amanda Rocha,Headset,Áudio,265.4,1,SUDESTE,Camila,Cartão,265.4
+2026-04-01,1599,Carlos Silva,SSD 1TB,Hardware,510.17,2,SUDESTE,Ana,Boleto,1020.34
+2026-03-14,1600,Vanessa Melo,AirPods,Áudio,1516.2,3,NORDESTE,Bruno,Boleto,4548.6
+2026-02-19,1601,Carlos Silva,Processador Ryzen,Hardware,1954.7,5,NORDESTE,Bruno,Cartão,9773.5
+2026-05-10,1602,Juliana Castro,Mouse Gamer,Periféricos,151.76,5,NORDESTE,Ana,Boleto,758.8
+2026-03-07,1603,Lucas Martins,AirPods,Áudio,1487.68,5,NORTE,Lucas,Boleto,7438.400000000001
+2026-05-04,1604,Pedro Henrique,Monitor 24,Eletrônicos,1261.79,4,CENTRO-OESTE,Ana,Cartão,5047.16
+2026-01-30,1605,Patricia Gomes,Cadeira Gamer,Móveis,1644.32,2,NORDESTE,Lucas,Cartão,3288.64
+2026-05-13,1606,Patricia Gomes,AirPods,Áudio,1262.72,3,NORDESTE,Ana,Cartão,3788.16
+2026-06-22,1607,Carla Mendes,Headset,Áudio,256.26,2,NORDESTE,Camila,PIX,512.52
+2026-05-27,1608,Carla Mendes,Cadeira Gamer,Móveis,1685.8,2,SUL,Bruno,Boleto,3371.6
+2026-03-03,1609,Patricia Gomes,Cadeira Gamer,Móveis,1694.44,2,CENTRO-OESTE,Camila,PIX,3388.88
+2026-01-28,1610,Carlos Silva,Mouse Gamer,Periféricos,162.61,4,CENTRO-OESTE,Ana,Cartão,650.44
+2026-04-06,1611,Lucas Martins,Notebook Acer,Eletrônicos,3563.41,5,NORTE,Bruno,Boleto,17817.05
+2026-03-13,1612,Rafael Costa,SSD 1TB,Hardware,491.1,5,SUDESTE,Lucas,Cartão,2455.5
+2026-05-19,1613,Amanda Rocha,Notebook Dell,Eletrônicos,4502.23,4,NORTE,Ana,Boleto,18008.92
+2026-05-13,1614,Carlos Silva,Processador Ryzen,Hardware,1733.63,1,SUL,Lucas,Boleto,1733.63
+2026-01-26,1615,Amanda Rocha,Headset,Áudio,272.25,3,CENTRO-OESTE,Camila,PIX,816.75
+2026-03-10,1616,Vanessa Melo,Processador Ryzen,Hardware,1965.07,3,SUL,Lucas,Cartão,5895.21
+2026-02-23,1617,Vanessa Melo,SSD 1TB,Hardware,540.87,3,NORTE,Camila,Cartão,1622.6100000000001
+2026-02-16,1618,Patricia Gomes,Notebook Acer,Eletrônicos,3427.04,5,SUDESTE,Camila,PIX,17135.2
+2026-05-23,1619,Rafael Costa,SSD 1TB,Hardware,557.06,2,SUL,Lucas,PIX,1114.12
+2026-02-15,1620,Thiago Ribeiro,SSD 1TB,Hardware,519.96,5,NORTE,Camila,Cartão,2599.8
+2026-05-24,1621,Amanda Rocha,Notebook Acer,Eletrônicos,3365.3,1,SUDESTE,Bruno,Cartão,3365.3
+2026-05-02,1622,Lucas Martins,Mouse Gamer,Periféricos,148.5,3,NORDESTE,Camila,Boleto,445.5
+2026-05-23,1623,Fernanda Lima,Cadeira Gamer,Móveis,1743.89,4,NORDESTE,Bruno,Boleto,6975.56
+2026-05-28,1624,Vanessa Melo,AirPods,Áudio,1308.87,3,NORDESTE,Lucas,Boleto,3926.6099999999997
+2026-04-25,1625,Pedro Henrique,Mouse Gamer,Periféricos,146.43,3,SUL,Bruno,Boleto,439.29
+2026-03-28,1626,Leonardo Santos,SSD 1TB,Hardware,533.65,5,SUDESTE,Ana,PIX,2668.25
+2026-03-29,1627,Lucas Martins,Monitor 24,Eletrônicos,1155.24,3,CENTRO-OESTE,Lucas,Cartão,3465.7200000000003
+2026-04-24,1628,Pedro Henrique,Headset,Áudio,293.88,5,NORTE,Bruno,PIX,1469.4
+2026-01-06,1629,João Pedro,Teclado Mecânico,Periféricos,334.58,3,SUL,Bruno,Cartão,1003.74
+2026-01-27,1630,Marina Souza,Mouse Gamer,Periféricos,136.91,4,SUDESTE,Lucas,Boleto,547.64
+2026-01-22,1631,João Pedro,Mouse Gamer,Periféricos,142.87,2,NORTE,Camila,PIX,285.74
+2026-03-05,1632,Rafael Costa,Cadeira Gamer,Móveis,1779.54,2,CENTRO-OESTE,Bruno,PIX,3559.08
+2026-01-09,1633,Carla Mendes,Headset,Áudio,300.18,3,NORTE,Camila,Boleto,900.54
+2026-04-24,1634,Amanda Rocha,Teclado Mecânico,Periféricos,350.05,5,CENTRO-OESTE,Lucas,Boleto,1750.25
+2026-06-12,1635,Juliana Castro,Notebook Acer,Eletrônicos,3651.88,5,NORDESTE,Lucas,Boleto,18259.4
+2026-02-28,1636,Beatriz Oliveira,Mouse Gamer,Periféricos,148.26,3,NORDESTE,Bruno,Cartão,444.78
+2026-01-03,1637,Vanessa Melo,Notebook Dell,Eletrônicos,4520.98,2,NORDESTE,Lucas,Boleto,9041.96
+2026-01-03,1638,Juliana Castro,Processador Ryzen,Hardware,1960.9,4,SUDESTE,Lucas,Cartão,7843.6
+2026-06-02,1639,Vanessa Melo,Monitor 24,Eletrônicos,1271.22,5,SUL,Lucas,Boleto,6356.1
+2026-04-22,1640,Leonardo Santos,SSD 1TB,Hardware,493.99,4,SUL,Camila,PIX,1975.96
+2026-04-19,1641,Lucas Martins,Monitor 24,Eletrônicos,1203.99,5,NORDESTE,Camila,Cartão,6019.95
+2026-02-18,1642,Fernanda Lima,Mouse Gamer,Periféricos,140.47,3,NORTE,Lucas,Cartão,421.40999999999997
+2026-06-29,1643,Carlos Silva,Notebook Acer,Eletrônicos,3694.08,3,SUL,Ana,Boleto,11082.24
+2026-01-06,1644,Lucas Martins,Teclado Mecânico,Periféricos,350.23,3,SUL,Lucas,Boleto,1050.69
+2026-01-03,1645,Carla Mendes,Monitor 24,Eletrônicos,1101.65,1,SUL,Camila,Cartão,1101.65
+2026-03-21,1646,Marina Souza,Processador Ryzen,Hardware,1979.27,4,NORDESTE,Ana,PIX,7917.08
+2026-01-15,1647,Carla Mendes,Cadeira Gamer,Móveis,1899.24,1,SUL,Bruno,Cartão,1899.24
+2026-04-08,1648,Leonardo Santos,Notebook Dell,Eletrônicos,4159.77,2,NORTE,Bruno,Boleto,8319.54
+2026-01-09,1649,Gabriel Alves,Monitor 24,Eletrônicos,1190.6,1,NORTE,Lucas,Boleto,1190.6
+2026-03-21,1650,Fernanda Lima,Headset,Áudio,260.88,1,NORDESTE,Lucas,Boleto,260.88
+2026-03-18,1651,Gabriel Alves,Monitor 24,Eletrônicos,1166.5,1,SUDESTE,Bruno,Boleto,1166.5
+2026-04-22,1652,Fernanda Lima,Headset,Áudio,252.84,3,NORTE,Bruno,PIX,758.52
+2026-01-11,1653,Rafael Costa,Notebook Acer,Eletrônicos,3909.77,4,NORDESTE,Ana,PIX,15639.08
+2026-02-10,1654,Thiago Ribeiro,Processador Ryzen,Hardware,1652.9,5,SUDESTE,Ana,Cartão,8264.5
+2026-06-15,1655,Rafael Costa,Teclado Mecânico,Periféricos,332.89,1,NORTE,Bruno,Cartão,332.89
+2026-05-23,1656,Gabriel Alves,Headset,Áudio,297.11,4,SUDESTE,Lucas,Cartão,1188.44
+2026-02-04,1657,Pedro Henrique,Cadeira Gamer,Móveis,1943.52,4,CENTRO-OESTE,Camila,Boleto,7774.08
+2026-06-28,1658,Vanessa Melo,Processador Ryzen,Hardware,1688.32,2,NORDESTE,Lucas,Cartão,3376.64
+2026-06-03,1659,Rafael Costa,AirPods,Áudio,1304.9,5,NORTE,Camila,Cartão,6524.5
+2026-05-19,1660,Leonardo Santos,Headset,Áudio,277.43,5,SUL,Ana,Boleto,1387.15
+2026-04-04,1661,Leonardo Santos,Notebook Acer,Eletrônicos,3506.7,1,SUL,Lucas,Boleto,3506.7
+2026-02-09,1662,Thiago Ribeiro,Notebook Acer,Eletrônicos,3539.52,4,SUDESTE,Ana,Boleto,14158.08
+2026-06-18,1663,Amanda Rocha,Mouse Gamer,Periféricos,136.31,2,SUDESTE,Bruno,PIX,272.62
+2026-05-05,1664,Leonardo Santos,Monitor 24,Eletrônicos,1103.7,5,NORTE,Camila,PIX,5518.5
+2026-04-04,1665,Carlos Silva,Monitor 24,Eletrônicos,1225.43,1,SUL,Lucas,PIX,1225.43
+2026-04-30,1666,Vanessa Melo,Notebook Dell,Eletrônicos,4374.83,4,SUDESTE,Camila,Boleto,17499.32
+2026-01-11,1667,Gabriel Alves,Mouse Gamer,Periféricos,160.03,1,CENTRO-OESTE,Ana,PIX,160.03
+2026-03-01,1668,Patricia Gomes,AirPods,Áudio,1367.89,2,CENTRO-OESTE,Bruno,Boleto,2735.78
+2026-05-23,1669,Vanessa Melo,SSD 1TB,Hardware,545.6,5,NORTE,Lucas,PIX,2728.0
+2026-02-12,1670,Thiago Ribeiro,Teclado Mecânico,Periféricos,323.2,5,SUL,Lucas,Cartão,1616.0
+2026-03-22,1671,Vanessa Melo,AirPods,Áudio,1537.61,3,NORTE,Lucas,Boleto,4612.83
+2026-03-24,1672,Gabriel Alves,Notebook Acer,Eletrônicos,3508.13,5,NORTE,Camila,Cartão,17540.65
+2026-04-26,1673,Marina Souza,Processador Ryzen,Hardware,1965.54,1,NORDESTE,Ana,Boleto,1965.54
+2026-02-04,1674,Gabriel Alves,Cadeira Gamer,Móveis,1622.36,2,NORDESTE,Ana,Boleto,3244.72
+2026-03-12,1675,Rafael Costa,AirPods,Áudio,1403.16,5,SUDESTE,Ana,Cartão,7015.8
+2026-04-02,1676,Patricia Gomes,Teclado Mecânico,Periféricos,296.86,3,SUL,Camila,Cartão,890.58
+2026-01-24,1677,João Pedro,Notebook Acer,Eletrônicos,3625.85,2,NORDESTE,Lucas,PIX,7251.7
+2026-05-05,1678,Juliana Castro,Notebook Acer,Eletrônicos,3936.44,1,SUDESTE,Lucas,PIX,3936.44
+2026-01-15,1679,Beatriz Oliveira,Headset,Áudio,271.48,4,SUDESTE,Bruno,Boleto,1085.92
+2026-06-17,1680,Marina Souza,Notebook Acer,Eletrônicos,4017.2,4,NORDESTE,Ana,Cartão,16068.8
+2026-05-19,1681,Patricia Gomes,Notebook Acer,Eletrônicos,3440.69,5,SUL,Ana,Boleto,17203.45
+2026-04-11,1682,João Pedro,Processador Ryzen,Hardware,1891.02,5,SUL,Lucas,Cartão,9455.1
+2026-04-11,1683,Carla Mendes,Teclado Mecânico,Periféricos,296.46,1,CENTRO-OESTE,Ana,Boleto,296.46
+2026-04-13,1684,Beatriz Oliveira,Cadeira Gamer,Móveis,1650.63,5,SUL,Bruno,Cartão,8253.150000000001
+2026-05-24,1685,Gabriel Alves,Monitor 24,Eletrônicos,1197.09,5,CENTRO-OESTE,Bruno,PIX,5985.45
+2026-01-19,1686,João Pedro,Cadeira Gamer,Móveis,1899.64,3,SUDESTE,Lucas,Cartão,5698.92
+2026-04-04,1687,Carlos Silva,Headset,Áudio,262.67,3,NORDESTE,Bruno,Cartão,788.01
+2026-06-07,1688,Marina Souza,Processador Ryzen,Hardware,1844.35,4,SUL,Bruno,Boleto,7377.4
+2026-04-06,1689,Fernanda Lima,Teclado Mecânico,Periféricos,336.49,1,SUDESTE,Bruno,Boleto,336.49
+2026-02-07,1690,Juliana Castro,Cadeira Gamer,Móveis,1624.94,1,NORTE,Lucas,PIX,1624.94
+2026-03-26,1691,Gabriel Alves,Monitor 24,Eletrônicos,1257.6,2,CENTRO-OESTE,Camila,Boleto,2515.2
+2026-05-04,1692,Carlos Silva,Notebook Acer,Eletrônicos,3870.14,2,NORTE,Ana,Cartão,7740.28
+2026-02-13,1693,Lucas Martins,Notebook Dell,Eletrônicos,4305.61,5,SUDESTE,Lucas,Boleto,21528.05
+2026-01-03,1694,Vanessa Melo,Mouse Gamer,Periféricos,146.66,3,SUDESTE,Ana,Cartão,439.98
+2026-06-16,1695,Fernanda Lima,SSD 1TB,Hardware,492.04,4,NORDESTE,Lucas,Boleto,1968.16
+2026-05-17,1696,Pedro Henrique,Mouse Gamer,Periféricos,140.59,5,CENTRO-OESTE,Ana,PIX,702.95
+2026-03-05,1697,Leonardo Santos,AirPods,Áudio,1345.38,4,SUL,Ana,Cartão,5381.52
+2026-06-25,1698,Patricia Gomes,Headset,Áudio,271.9,3,CENTRO-OESTE,Camila,PIX,815.6999999999999
+2026-06-10,1699,Lucas Martins,Cadeira Gamer,Móveis,1936.32,1,SUL,Bruno,Cartão,1936.32
