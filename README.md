@@ -1,113 +1,63 @@
-# SalesFlow Analytics Pipeline
+# SalesFlow Analytics Pipeline 🚀
 
-Pipeline automatizado de dados de vendas desenvolvido com Python, Pandas e Streamlit para análise de dados, geração de KPIs e visualização de indicadores de negócio.
+Pipeline automatizado de dados de vendas desenvolvido com Python, Pandas e Streamlit para extração, transformação (ETL), geração de KPIs e visualização de indicadores de negócio.
 
 ---
 
-## Visão Geral do Projeto
+## 📝 Visão Geral do Projeto
 
-Este projeto simula um fluxo real de análise de dados utilizado em ambientes corporativos.
+Este projeto simula um fluxo real de engenharia e análise de dados utilizado em ambientes corporativos. O objetivo é transformar dados brutos de vendas em insights estratégicos para a tomada de decisão.
 
 O pipeline é responsável por:
-
-- Extrair dados brutos de vendas
-- Transformar e tratar os dados
-- Gerar KPIs de negócio
-- Exportar dados processados
-- Exibir indicadores em dashboard
-- Automatizar o processamento de dados
+- **Extrair** dados brutos de vendas de arquivos locais.
+- **Transformar** e limpar os datasets (tratamento de nulos, conversão de tipos, remoção de duplicadas).
+- **Calcular** KPIs de negócio cruciais para a empresa.
+- **Carregar/Exportar** os dados tratados para a camada analítica.
+- **Visualizar** os indicadores em um dashboard interativo.
 
 ---
 
-## Tecnologias Utilizadas
+## 📊 Regras de Negócio & KPIs Calculados
 
-- Python
-- Pandas
-- Streamlit
-- Matplotlib
-- VS Code
+O pipeline processa a base de dados para extrair as seguintes métricas:
+- **Faturamento Total:** Soma total das vendas no período.
+- **Volume de Vendas:** Quantidade total de transações e produtos vendidos.
+- **Ticket Médio:** Valor médio gasto por pedido.
+- **Produtos Mais Vendidos:** Identificação do ranking de performance de produtos.
+- **Análise Temporal:** Evolução do faturamento diário/mensal para identificação de tendências.
 
 ---
 
-## Estrutura do Projeto
+## 🛠️ Tecnologias Utilizadas
+
+- **Python** (Linguagem principal)
+- **Pandas** (Manipulação e tratamento dos dados)
+- **Streamlit** (Construção do dashboard interativo)
+- **Matplotlib/Seaborn** (Geração de gráficos estáticos)
+- **Logging** (Monitoramento e rastreabilidade do pipeline)
+
+---
+
+## 📁 Estrutura do Projeto
 
 ```bash
 salesflow-analytics-pipeline/
 │
 ├── data/
-│   ├── raw/
-│   └── processed/
+│   ├── raw/               # Dados brutos recebidos (sales.csv)
+│   └── processed/         # Dados limpos e agregados (sales_transformed.csv)
 │
 ├── scripts/
-│   ├── extract.py
-│   ├── transform.py
-│   ├── load.py
-│   ├── kpi.py
-│   └── main.py
-│
-├── dashboard/
-│   └── app.py
-│
-├── logs/
-│
-├── requirements.txt
-│
-└── README.md
-
-
-
-# SalesFlow Analytics Pipeline
-
-Automated sales data pipeline developed with Python, Pandas and Streamlit for data analysis, KPI generation and business intelligence visualization.
-
----
-
-## Project Overview
-
-This project simulates a real-world sales analytics workflow used in data environments.
-
-The pipeline is responsible for:
-
-- Extracting raw sales data
-- Transforming and cleaning datasets
-- Creating business KPIs
-- Exporting processed files
-- Displaying analytics in a dashboard
-- Automating data processing workflows
-
----
-
-## Technologies Used
-
-- Python
-- Pandas
-- Streamlit
-- Matplotlib
-- VS Code
-
----
-
-## Project Structure
-
-```bash
-salesflow-analytics-pipeline/
-│
-├── data/
-│   ├── raw/
-│   └── processed/
-│
-├── scripts/
-│   ├── extract.py
-│   ├── transform.py
-│   ├── load.py
-│   ├── kpi.py
-│   └── main.py
-│
-├── dashboard/
-│   └── app.py
+│   ├── extract.py         # Módulo de extração de dados
+│   ├── transform.py       # Módulo de limpeza e tratamento
+│   ├── kpi.py             # Módulo de cálculo das regras de negócio
+│   ├── load.py            # Módulo de carga dos dados tratados
+│   ├── charts.py          # Funções auxiliares de plotagem
+│   ├── app.py             # Interface e visualização do Streamlit
+│   └── main.py            # Orquestrador do pipeline (ponto de entrada)
 │
 ├── logs/
+│   └── pipeline.log       # Arquivo de monitoramento das execuções
 │
-├── requirements.txt
-│
-└── README.md
+├── requirements.txt       # Dependências do projeto
+└── README.md              # Documentação
